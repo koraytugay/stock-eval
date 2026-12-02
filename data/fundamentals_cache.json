@@ -1180,10 +1180,23 @@
     "warnings": []
   },
   "8316.T": {
-    "balance_sheet_date": "2026-06-30",
-    "capex": 477.52,
+    "schema": 5,
+    "source": "Yahoo Finance",
     "currency": "JPY",
+    "fetched_at": "2026-12-02",
+    "filed": null,
     "fcf_basis": "FY",
+    "fcf_period_end": "2026-03-31",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": -10283.139,
+    "capex": 477.52,
+    "free_cash_flow": -10760.659,
+    "total_cash": 68706.61,
+    "total_debt": 30227.873,
+    "net_debt": -38478.737,
+    "shares_outstanding": 7.579,
+    "market_cap": null,
+    "market_cap_currency": null,
     "fcf_history": [
       [
         "2023-03-31",
@@ -1202,19 +1215,6 @@
         -10760.659
       ]
     ],
-    "fcf_period_end": "2026-03-31",
-    "fetched_at": "2026-10-29",
-    "filed": null,
-    "free_cash_flow": -10760.659,
-    "market_cap": 24424.062,
-    "market_cap_currency": "JPY",
-    "net_debt": -39463.361,
-    "operating_cash_flow": -10283.139,
-    "schema": 5,
-    "shares_outstanding": 3.798,
-    "source": "Yahoo Finance",
-    "total_cash": 71464.388,
-    "total_debt": 32001.027,
     "warnings": []
   },
   "8697.T": {
@@ -3918,18 +3918,30 @@
     "warnings": []
   },
   "ALLE": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.104,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-22",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 0.844,
+    "capex": 0.104,
+    "free_cash_flow": 0.74,
+    "interest_paid": 0.098,
+    "total_cash": 0.388,
+    "total_debt": 2.032,
+    "net_debt": 1.644,
+    "shares_outstanding": 0.084,
     "fcf_history": [
       [
         "2012-12-31",
-        0.25
+        0.244
       ],
       [
         "2013-12-31",
-        0.204
+        0.191
       ],
       [
         "2014-12-31",
@@ -3937,23 +3949,23 @@
       ],
       [
         "2015-12-31",
-        0.222
+        0.221
       ],
       [
         "2016-12-31",
-        0.335
+        0.333
       ],
       [
         "2017-12-31",
-        0.298
+        0.294
       ],
       [
         "2018-12-31",
-        0.409
+        0.408
       ],
       [
         "2019-12-31",
-        0.423
+        0.422
       ],
       [
         "2020-12-31",
@@ -3965,7 +3977,7 @@
       ],
       [
         "2022-12-31",
-        0.396
+        0.395
       ],
       [
         "2023-12-31",
@@ -3980,18 +3992,6 @@
         0.686
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-22",
-    "free_cash_flow": 0.74,
-    "interest_paid": 0.098,
-    "net_debt": 1.644,
-    "operating_cash_flow": 0.844,
-    "schema": 5,
-    "shares_outstanding": 0.084,
-    "source": "SEC EDGAR",
-    "total_cash": 0.388,
-    "total_debt": 2.032,
     "warnings": []
   },
   "ALNY": {
@@ -6523,10 +6523,22 @@
     "warnings": []
   },
   "AXP": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 3.716,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-23",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 17.626,
+    "capex": 3.716,
+    "free_cash_flow": 13.91,
+    "interest_paid": 8.0,
+    "total_cash": 43.203,
+    "total_debt": 59.953,
+    "net_debt": 16.75,
+    "shares_outstanding": 0.671,
     "fcf_history": [
       [
         "2007-12-31",
@@ -6547,6 +6559,26 @@
       [
         "2011-12-31",
         9.286
+      ],
+      [
+        "2012-12-31",
+        6.029
+      ],
+      [
+        "2013-12-31",
+        7.541
+      ],
+      [
+        "2014-12-31",
+        9.795
+      ],
+      [
+        "2015-12-31",
+        9.365
+      ],
+      [
+        "2016-12-31",
+        6.916
       ],
       [
         "2017-12-31",
@@ -6585,18 +6617,6 @@
         16.003
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-23",
-    "free_cash_flow": 13.91,
-    "interest_paid": 8.0,
-    "net_debt": 16.75,
-    "operating_cash_flow": 17.626,
-    "schema": 5,
-    "shares_outstanding": 0.671,
-    "source": "SEC EDGAR",
-    "total_cash": 43.203,
-    "total_debt": 59.953,
     "warnings": []
   },
   "AZN.L": {
@@ -6638,10 +6658,22 @@
     "warnings": []
   },
   "AZO": {
-    "balance_sheet_date": "2026-08-29",
-    "capex": 1.434,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-26",
     "fcf_basis": "FY",
+    "fcf_period_end": "2026-08-29",
+    "balance_sheet_date": "2026-08-29",
+    "operating_cash_flow": 3.249,
+    "capex": 1.434,
+    "free_cash_flow": 1.816,
+    "interest_paid": 0.413,
+    "total_cash": 0.326,
+    "total_debt": 9.078,
+    "net_debt": 8.752,
+    "shares_outstanding": 0.016,
     "fcf_history": [
       [
         "2008-08-30",
@@ -6666,6 +6698,14 @@
       [
         "2013-08-31",
         1.001
+      ],
+      [
+        "2014-08-30",
+        0.903
+      ],
+      [
+        "2015-08-29",
+        1.092
       ],
       [
         "2016-08-27",
@@ -6712,18 +6752,6 @@
         1.816
       ]
     ],
-    "fcf_period_end": "2026-08-29",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-26",
-    "free_cash_flow": 1.816,
-    "interest_paid": 0.413,
-    "net_debt": 8.752,
-    "operating_cash_flow": 3.249,
-    "schema": 5,
-    "shares_outstanding": 0.016,
-    "source": "SEC EDGAR",
-    "total_cash": 0.326,
-    "total_debt": 9.078,
     "warnings": []
   },
   "BA": {
@@ -7790,44 +7818,44 @@
     "warnings": []
   },
   "BG": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.701,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": -0.955,
+    "capex": 1.701,
+    "free_cash_flow": -2.714,
+    "interest_paid": 0.787,
+    "total_cash": 0.524,
+    "total_debt": 16.746,
+    "net_debt": 16.222,
+    "shares_outstanding": 0.192,
     "fcf_history": [
       [
         "2021-12-31",
-        -3.293
+        -3.382
       ],
       [
         "2022-12-31",
-        -6.104
+        -6.172
       ],
       [
         "2023-12-31",
-        2.186
+        2.092
       ],
       [
         "2024-12-31",
-        0.524
+        0.473
       ],
       [
         "2025-12-31",
-        -0.879
+        -0.906
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": -2.656,
-    "interest_paid": 0.787,
-    "net_debt": 16.222,
-    "operating_cash_flow": -0.955,
-    "schema": 5,
-    "shares_outstanding": 0.192,
-    "source": "SEC EDGAR",
-    "total_cash": 0.524,
-    "total_debt": 16.746,
     "warnings": []
   },
   "BHARTIARTL.NS": {
@@ -7945,10 +7973,22 @@
     "warnings": []
   },
   "BIIB": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.176,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-28",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 2.247,
+    "capex": 0.176,
+    "free_cash_flow": 2.071,
+    "interest_paid": 0.264,
+    "total_cash": 1.304,
+    "total_debt": 7.292,
+    "net_debt": 5.988,
+    "shares_outstanding": 0.148,
     "fcf_history": [
       [
         "2007-12-31",
@@ -7956,11 +7996,11 @@
       ],
       [
         "2008-12-31",
-        1.286
+        1.28
       ],
       [
         "2009-12-31",
-        0.909
+        0.902
       ],
       [
         "2010-12-31",
@@ -7968,7 +8008,7 @@
       ],
       [
         "2011-12-31",
-        1.52
+        1.487
       ],
       [
         "2012-12-31",
@@ -7980,11 +8020,11 @@
       ],
       [
         "2014-12-31",
-        2.654
+        2.647
       ],
       [
         "2015-12-31",
-        3.276
+        3.23
       ],
       [
         "2016-12-31",
@@ -7992,11 +8032,11 @@
       ],
       [
         "2017-12-31",
-        3.684
+        3.553
       ],
       [
         "2018-12-31",
-        5.417
+        5.374
       ],
       [
         "2019-12-31",
@@ -8004,11 +8044,11 @@
       ],
       [
         "2020-12-31",
-        3.805
+        3.745
       ],
       [
         "2021-12-31",
-        3.382
+        3.21
       ],
       [
         "2022-12-31",
@@ -8027,18 +8067,6 @@
         2.051
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-28",
-    "free_cash_flow": 2.071,
-    "interest_paid": 0.264,
-    "net_debt": 5.988,
-    "operating_cash_flow": 2.247,
-    "schema": 5,
-    "shares_outstanding": 0.148,
-    "source": "SEC EDGAR",
-    "total_cash": 1.304,
-    "total_debt": 7.292,
     "warnings": []
   },
   "BKNG": {
@@ -8275,50 +8303,62 @@
     "warnings": []
   },
   "BMY": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.366,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 10.652,
+    "capex": 1.366,
+    "free_cash_flow": 9.286,
+    "interest_paid": 1.7,
+    "total_cash": 9.574,
+    "total_debt": 43.645,
+    "net_debt": 34.071,
+    "shares_outstanding": 2.044,
     "fcf_history": [
       [
         "2007-12-31",
-        2.31
+        1.547
       ],
       [
         "2008-12-31",
-        2.766
+        1.77
       ],
       [
         "2009-12-31",
-        3.335
+        2.085
       ],
       [
         "2010-12-31",
-        4.067
+        2.656
       ],
       [
         "2011-12-31",
-        4.473
+        2.922
       ],
       [
         "2012-12-31",
-        6.393
+        5.852
       ],
       [
         "2013-12-31",
-        3.008
+        2.991
       ],
       [
         "2014-12-31",
-        2.622
+        2.597
       ],
       [
         "2015-12-31",
-        1.285
+        1.219
       ],
       [
         "2016-12-31",
-        1.843
+        1.793
       ],
       [
         "2017-12-31",
@@ -8326,23 +8366,23 @@
       ],
       [
         "2018-12-31",
-        6.115
+        6.088
       ],
       [
         "2019-12-31",
-        7.374
+        7.353
       ],
       [
         "2020-12-31",
-        13.299
+        13.279
       ],
       [
         "2021-12-31",
-        15.234
+        15.214
       ],
       [
         "2022-12-31",
-        11.948
+        11.93
       ],
       [
         "2023-12-31",
@@ -8357,18 +8397,6 @@
         12.845
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 9.286,
-    "interest_paid": 1.7,
-    "net_debt": 34.071,
-    "operating_cash_flow": 10.652,
-    "schema": 5,
-    "shares_outstanding": 2.044,
-    "source": "SEC EDGAR",
-    "total_cash": 9.574,
-    "total_debt": 43.645,
     "warnings": []
   },
   "BN": {
@@ -9175,56 +9203,100 @@
     ]
   },
   "C": {
-    "balance_sheet_date": "2025-12-31",
-    "capex": 6.52,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-02-20",
     "fcf_basis": "FY",
+    "fcf_period_end": "2025-12-31",
+    "balance_sheet_date": "2025-12-31",
+    "operating_cash_flow": -67.632,
+    "capex": 6.52,
+    "free_cash_flow": -74.298,
+    "interest_paid": 80.983,
+    "total_cash": 349.579,
+    "total_debt": 367.705,
+    "net_debt": 18.126,
+    "shares_outstanding": 1.749,
     "fcf_history": [
       [
+        "2007-12-31",
+        -75.837
+      ],
+      [
+        "2008-12-31",
+        93.906
+      ],
+      [
+        "2009-12-31",
+        -56.969
+      ],
+      [
+        "2010-12-31",
+        33.042
+      ],
+      [
+        "2011-12-31",
+        61.199
+      ],
+      [
+        "2012-12-31",
+        -14.185
+      ],
+      [
+        "2013-12-31",
+        59.527
+      ],
+      [
+        "2014-12-31",
+        42.765
+      ],
+      [
+        "2015-12-31",
+        36.449
+      ],
+      [
+        "2016-12-31",
+        50.914
+      ],
+      [
+        "2017-12-31",
+        -12.195
+      ],
+      [
         "2018-12-31",
-        33.178
+        33.143
       ],
       [
         "2019-12-31",
-        -18.173
+        -18.239
       ],
       [
         "2020-12-31",
-        -26.934
+        -26.974
       ],
       [
         "2021-12-31",
-        42.971
+        42.898
       ],
       [
         "2022-12-31",
-        19.437
+        19.348
       ],
       [
         "2023-12-31",
-        -79.999
+        -80.152
       ],
       [
         "2024-12-31",
-        -26.169
+        -26.32
       ],
       [
         "2025-12-31",
-        -74.152
+        -74.298
       ]
     ],
-    "fcf_period_end": "2025-12-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-02-20",
-    "free_cash_flow": -74.152,
-    "interest_paid": 80.983,
-    "net_debt": 18.126,
-    "operating_cash_flow": -67.632,
-    "schema": 5,
-    "shares_outstanding": 1.749,
-    "source": "SEC EDGAR",
-    "total_cash": 349.579,
-    "total_debt": 367.705,
     "warnings": []
   },
   "CACE.TO": {
@@ -11317,10 +11389,22 @@
     "warnings": []
   },
   "CLX": {
-    "balance_sheet_date": "2026-03-31",
-    "capex": 0.196,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-04-30",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-03-31",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 0.576,
+    "capex": 0.196,
+    "free_cash_flow": 0.366,
+    "interest_paid": 0.097,
+    "total_cash": 0.184,
+    "total_debt": 5.158,
+    "net_debt": 4.974,
+    "shares_outstanding": 0.121,
     "fcf_history": [
       [
         "2008-06-30",
@@ -11376,37 +11460,25 @@
       ],
       [
         "2021-06-30",
-        0.945
+        0.936
       ],
       [
         "2022-06-30",
-        0.535
+        0.526
       ],
       [
         "2023-06-30",
-        0.93
+        0.918
       ],
       [
         "2024-06-30",
-        0.483
+        0.471
       ],
       [
         "2025-06-30",
-        0.761
+        0.747
       ]
     ],
-    "fcf_period_end": "2026-03-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-04-30",
-    "free_cash_flow": 0.38,
-    "interest_paid": 0.097,
-    "net_debt": 2.891,
-    "operating_cash_flow": 0.576,
-    "schema": 5,
-    "shares_outstanding": 0.121,
-    "source": "SEC EDGAR",
-    "total_cash": 1.187,
-    "total_debt": 4.078,
     "warnings": []
   },
   "CM.TO": {
@@ -11642,10 +11714,22 @@
     "warnings": []
   },
   "CMG": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.838,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 2.348,
+    "capex": 0.838,
+    "free_cash_flow": 1.51,
+    "interest_paid": null,
+    "total_cash": 0.634,
+    "total_debt": 0.0,
+    "net_debt": -0.634,
+    "shares_outstanding": 1.265,
     "fcf_history": [
       [
         "2008-12-31",
@@ -11670,6 +11754,14 @@
       [
         "2013-12-31",
         0.329
+      ],
+      [
+        "2014-12-31",
+        0.429
+      ],
+      [
+        "2015-12-31",
+        0.426
       ],
       [
         "2016-12-31",
@@ -11712,18 +11804,6 @@
         1.448
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 1.51,
-    "interest_paid": null,
-    "net_debt": -0.634,
-    "operating_cash_flow": 2.348,
-    "schema": 5,
-    "shares_outstanding": 1.265,
-    "source": "SEC EDGAR",
-    "total_cash": 0.634,
-    "total_debt": 0.0,
     "warnings": []
   },
   "CMI": {
@@ -11863,10 +11943,22 @@
     ]
   },
   "CNC": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.781,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-27",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 4.724,
+    "capex": 0.781,
+    "free_cash_flow": 3.942,
+    "interest_paid": 0.627,
+    "total_cash": 20.7,
+    "total_debt": 15.542,
+    "net_debt": -5.158,
+    "shares_outstanding": 0.495,
     "fcf_history": [
       [
         "2008-12-31",
@@ -11874,11 +11966,11 @@
       ],
       [
         "2009-12-31",
-        0.224
+        0.222
       ],
       [
         "2010-12-31",
-        0.05
+        0.047
       ],
       [
         "2011-12-31",
@@ -11890,7 +11982,7 @@
       ],
       [
         "2013-12-31",
-        0.314
+        0.313
       ],
       [
         "2014-12-31",
@@ -11898,7 +11990,7 @@
       ],
       [
         "2015-12-31",
-        0.508
+        0.506
       ],
       [
         "2016-12-31",
@@ -11941,25 +12033,25 @@
         4.321
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-27",
-    "free_cash_flow": 3.943,
-    "interest_paid": 0.627,
-    "net_debt": -5.158,
-    "operating_cash_flow": 4.724,
-    "schema": 5,
-    "shares_outstanding": 0.495,
-    "source": "SEC EDGAR",
-    "total_cash": 20.7,
-    "total_debt": 15.542,
     "warnings": []
   },
   "CNP": {
-    "balance_sheet_date": "2026-03-31",
-    "capex": 5.03,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-04-23",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-03-31",
+    "balance_sheet_date": "2026-03-31",
+    "operating_cash_flow": 2.358,
+    "capex": 5.03,
+    "free_cash_flow": -2.672,
+    "interest_paid": 0.805,
+    "total_cash": 0.639,
+    "total_debt": 22.476,
+    "net_debt": 21.837,
+    "shares_outstanding": 0.654,
     "fcf_history": [
       [
         "2023-12-31",
@@ -11974,18 +12066,6 @@
         -2.384
       ]
     ],
-    "fcf_period_end": "2026-03-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-04-23",
-    "free_cash_flow": -2.672,
-    "interest_paid": 0.948,
-    "net_debt": 21.837,
-    "operating_cash_flow": 2.358,
-    "schema": 5,
-    "shares_outstanding": 0.654,
-    "source": "SEC EDGAR",
-    "total_cash": 0.639,
-    "total_debt": 22.476,
     "warnings": []
   },
   "CNQ.TO": {
@@ -13608,10 +13688,22 @@
     "warnings": []
   },
   "CTAS": {
-    "balance_sheet_date": "2026-08-31",
-    "capex": 0.401,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-07",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-08-31",
+    "balance_sheet_date": "2026-08-31",
+    "operating_cash_flow": 2.434,
+    "capex": 0.401,
+    "free_cash_flow": 2.033,
+    "interest_paid": 0.106,
+    "total_cash": 0.244,
+    "total_debt": 1.43,
+    "net_debt": 1.186,
+    "shares_outstanding": 0.397,
     "fcf_history": [
       [
         "2009-05-31",
@@ -13624,6 +13716,14 @@
       [
         "2011-05-31",
         0.158
+      ],
+      [
+        "2012-05-31",
+        0.309
+      ],
+      [
+        "2013-05-31",
+        0.356
       ],
       [
         "2014-05-31",
@@ -13678,18 +13778,6 @@
         1.881
       ]
     ],
-    "fcf_period_end": "2026-08-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-07",
-    "free_cash_flow": 2.033,
-    "interest_paid": 0.106,
-    "net_debt": 1.186,
-    "operating_cash_flow": 2.434,
-    "schema": 5,
-    "shares_outstanding": 0.397,
-    "source": "SEC EDGAR",
-    "total_cash": 0.244,
-    "total_debt": 1.43,
     "warnings": []
   },
   "CTC-A.TO": {
@@ -13866,10 +13954,22 @@
     "warnings": []
   },
   "CVNA": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.217,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-28",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.33,
+    "capex": 0.217,
+    "free_cash_flow": 0.467,
+    "interest_paid": 0.468,
+    "total_cash": 3.049,
+    "total_debt": 5.176,
+    "net_debt": 2.127,
+    "shares_outstanding": 0.74,
     "fcf_history": [
       [
         "2015-12-31",
@@ -13909,25 +14009,13 @@
       ],
       [
         "2024-12-31",
-        0.827
+        0.633
       ],
       [
         "2025-12-31",
-        0.889
+        0.401
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-28",
-    "free_cash_flow": 1.113,
-    "interest_paid": 0.468,
-    "net_debt": 2.127,
-    "operating_cash_flow": 1.33,
-    "schema": 5,
-    "shares_outstanding": 0.74,
-    "source": "SEC EDGAR",
-    "total_cash": 3.049,
-    "total_debt": 5.176,
     "warnings": []
   },
   "CVS": {
@@ -14725,10 +14813,22 @@
     ]
   },
   "DECK": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.076,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.128,
+    "capex": 0.076,
+    "free_cash_flow": 1.053,
+    "interest_paid": 0.005,
+    "total_cash": 1.21,
+    "total_debt": 0.54,
+    "net_debt": -0.67,
+    "shares_outstanding": 0.133,
     "fcf_history": [
       [
         "2008-12-31",
@@ -14740,7 +14840,23 @@
       ],
       [
         "2010-12-31",
-        0.117
+        0.115
+      ],
+      [
+        "2011-12-31",
+        -0.028
+      ],
+      [
+        "2012-12-31",
+        0.102
+      ],
+      [
+        "2013-12-31",
+        0.182
+      ],
+      [
+        "2015-03-31",
+        0.079
       ],
       [
         "2016-03-31",
@@ -14787,18 +14903,6 @@
         1.097
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 1.053,
-    "interest_paid": 0.005,
-    "net_debt": -0.738,
-    "operating_cash_flow": 1.128,
-    "schema": 5,
-    "shares_outstanding": 0.133,
-    "source": "SEC EDGAR",
-    "total_cash": 1.21,
-    "total_debt": 0.472,
     "warnings": [
       "debt_from_yahoo"
     ]
@@ -14962,100 +15066,100 @@
     "warnings": []
   },
   "DGX": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.576,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-23",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.951,
+    "capex": 0.576,
+    "free_cash_flow": 1.324,
+    "interest_paid": 0.264,
+    "total_cash": 0.797,
+    "total_debt": 5.55,
+    "net_debt": 4.753,
+    "shares_outstanding": 0.11,
     "fcf_history": [
       [
         "2007-12-31",
-        0.708
+        0.681
       ],
       [
         "2008-12-31",
-        0.85
+        0.819
       ],
       [
         "2009-12-31",
-        0.83
+        0.793
       ],
       [
         "2010-12-31",
-        0.913
+        0.877
       ],
       [
         "2011-12-31",
-        0.734
+        0.699
       ],
       [
         "2012-12-31",
-        1.005
+        0.969
       ],
       [
         "2013-12-31",
-        0.421
+        0.387
       ],
       [
         "2014-12-31",
-        0.636
+        0.6
       ],
       [
         "2015-12-31",
-        0.558
+        0.514
       ],
       [
         "2016-12-31",
-        0.823
+        0.772
       ],
       [
         "2017-12-31",
-        0.923
+        0.871
       ],
       [
         "2018-12-31",
-        0.817
+        0.765
       ],
       [
         "2019-12-31",
-        0.843
+        0.795
       ],
       [
         "2020-12-31",
-        1.587
+        1.519
       ],
       [
         "2021-12-31",
-        1.83
+        1.745
       ],
       [
         "2022-12-31",
-        1.314
+        1.245
       ],
       [
         "2023-12-31",
-        0.864
+        0.81
       ],
       [
         "2024-12-31",
-        0.909
+        0.859
       ],
       [
         "2025-12-31",
-        1.359
+        1.305
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-23",
-    "free_cash_flow": 1.375,
-    "interest_paid": 0.264,
-    "net_debt": 4.753,
-    "operating_cash_flow": 1.951,
-    "schema": 5,
-    "shares_outstanding": 0.11,
-    "source": "SEC EDGAR",
-    "total_cash": 0.797,
-    "total_debt": 5.55,
     "warnings": []
   },
   "DHI": {
@@ -15843,10 +15947,22 @@
     "warnings": []
   },
   "DRI": {
-    "balance_sheet_date": "2026-08-30",
-    "capex": 0.735,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-02",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-08-30",
+    "balance_sheet_date": "2026-08-30",
+    "operating_cash_flow": 1.79,
+    "capex": 0.735,
+    "free_cash_flow": 1.054,
+    "interest_paid": 0.193,
+    "total_cash": 0.221,
+    "total_debt": 2.616,
+    "net_debt": 2.395,
+    "shares_outstanding": 0.113,
     "fcf_history": [
       [
         "2008-05-25",
@@ -15925,18 +16041,6 @@
         1.119
       ]
     ],
-    "fcf_period_end": "2026-08-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-02",
-    "free_cash_flow": 1.054,
-    "interest_paid": 0.193,
-    "net_debt": 2.395,
-    "operating_cash_flow": 1.79,
-    "schema": 5,
-    "shares_outstanding": 0.113,
-    "source": "SEC EDGAR",
-    "total_cash": 0.221,
-    "total_debt": 2.616,
     "warnings": []
   },
   "DT": {
@@ -15999,10 +16103,22 @@
     ]
   },
   "DTE": {
-    "balance_sheet_date": "2026-03-31",
-    "capex": 4.785,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-04-30",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-03-31",
+    "balance_sheet_date": "2026-03-31",
+    "operating_cash_flow": 3.295,
+    "capex": 4.281,
+    "free_cash_flow": -0.986,
+    "interest_paid": 0.978,
+    "total_cash": 0.238,
+    "total_debt": 26.711,
+    "net_debt": 26.473,
+    "shares_outstanding": 0.208,
     "fcf_history": [
       [
         "2022-12-31",
@@ -16021,18 +16137,6 @@
         -1.02
       ]
     ],
-    "fcf_period_end": "2026-03-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-04-30",
-    "free_cash_flow": -1.49,
-    "interest_paid": 0.978,
-    "net_debt": 26.473,
-    "operating_cash_flow": 3.295,
-    "schema": 5,
-    "shares_outstanding": 0.208,
-    "source": "SEC EDGAR",
-    "total_cash": 0.238,
-    "total_debt": 26.711,
     "warnings": [
       "capex_from_yahoo"
     ]
@@ -16321,10 +16425,22 @@
     "warnings": []
   },
   "DXCM": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.316,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.414,
+    "capex": 0.316,
+    "free_cash_flow": 1.098,
+    "interest_paid": 0.011,
+    "total_cash": 0.961,
+    "total_debt": 1.393,
+    "net_debt": 0.432,
+    "shares_outstanding": 0.373,
     "fcf_history": [
       [
         "2009-12-31",
@@ -16395,27 +16511,27 @@
         1.077
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 1.098,
-    "interest_paid": 0.011,
-    "net_debt": 0.437,
-    "operating_cash_flow": 1.414,
-    "schema": 5,
-    "shares_outstanding": 0.373,
-    "source": "SEC EDGAR",
-    "total_cash": 0.961,
-    "total_debt": 1.398,
     "warnings": [
       "debt_from_yahoo"
     ]
   },
   "EBAY": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.637,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 3.049,
+    "capex": 0.637,
+    "free_cash_flow": 2.412,
+    "interest_paid": 0.253,
+    "total_cash": 1.166,
+    "total_debt": 6.733,
+    "net_debt": 5.567,
+    "shares_outstanding": 0.439,
     "fcf_history": [
       [
         "2007-12-31",
@@ -16494,18 +16610,6 @@
         1.434
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 2.412,
-    "interest_paid": 0.253,
-    "net_debt": 5.567,
-    "operating_cash_flow": 3.049,
-    "schema": 5,
-    "shares_outstanding": 0.439,
-    "source": "SEC EDGAR",
-    "total_cash": 1.166,
-    "total_debt": 6.733,
     "warnings": []
   },
   "ECHO": {
@@ -16602,14 +16706,26 @@
     "warnings": []
   },
   "ECL": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.234,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 3.029,
+    "capex": 1.234,
+    "free_cash_flow": 1.78,
+    "interest_paid": 0.303,
+    "total_cash": 0.722,
+    "total_debt": 13.189,
+    "net_debt": 12.466,
+    "shares_outstanding": 0.28,
     "fcf_history": [
       [
         "2007-12-31",
-        0.491
+        0.489
       ],
       [
         "2008-12-31",
@@ -16617,31 +16733,47 @@
       ],
       [
         "2009-12-31",
-        0.443
+        0.441
       ],
       [
         "2010-12-31",
-        0.69
+        0.689
+      ],
+      [
+        "2011-12-31",
+        0.343
+      ],
+      [
+        "2012-12-31",
+        0.628
+      ],
+      [
+        "2013-12-31",
+        0.929
+      ],
+      [
+        "2014-12-31",
+        1.048
       ],
       [
         "2015-12-31",
-        1.229
+        1.214
       ],
       [
         "2016-12-31",
-        1.183
+        1.165
       ],
       [
         "2017-12-31",
-        1.223
+        1.209
       ],
       [
         "2018-12-31",
-        1.499
+        1.488
       ],
       [
         "2019-12-31",
-        1.689
+        1.672
       ],
       [
         "2020-12-31",
@@ -16649,56 +16781,44 @@
       ],
       [
         "2021-12-31",
-        1.419
+        1.405
       ],
       [
         "2022-12-31",
-        1.076
+        1.058
       ],
       [
         "2023-12-31",
-        1.637
+        1.616
       ],
       [
         "2024-12-31",
-        1.819
+        1.8
       ],
       [
         "2025-12-31",
-        1.904
+        1.887
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 1.795,
-    "interest_paid": 0.303,
-    "net_debt": 12.466,
-    "operating_cash_flow": 3.029,
-    "schema": 5,
-    "shares_outstanding": 0.28,
-    "source": "SEC EDGAR",
-    "total_cash": 0.722,
-    "total_debt": 13.189,
     "warnings": []
   },
   "ED": {
     "schema": 5,
     "source": "SEC EDGAR",
     "currency": "USD",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-05-07",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-11-05",
     "fcf_basis": "TTM",
-    "fcf_period_end": "2026-03-31",
-    "balance_sheet_date": "2026-03-31",
-    "operating_cash_flow": 4.137,
-    "capex": 4.782,
-    "free_cash_flow": -0.645,
-    "interest_paid": 1.166,
-    "total_cash": 0.147,
-    "total_debt": 26.67,
-    "net_debt": 26.523,
-    "shares_outstanding": 0.369,
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 4.305,
+    "capex": 5.355,
+    "free_cash_flow": -1.05,
+    "interest_paid": 1.154,
+    "total_cash": 0.1,
+    "total_debt": 26.193,
+    "net_debt": 26.093,
+    "shares_outstanding": 0.371,
     "fcf_history": [
       [
         "2009-12-31",
@@ -16730,7 +16850,7 @@
       ],
       [
         "2016-12-31",
-        0.624
+        0.623
       ],
       [
         "2017-12-31",
@@ -16742,11 +16862,11 @@
       ],
       [
         "2019-12-31",
-        -0.104
+        -0.201
       ],
       [
         "2020-12-31",
-        -1.128
+        -1.171
       ],
       [
         "2021-12-31",
@@ -16771,7 +16891,7 @@
     ],
     "warnings": [
       "capex_secondary",
-      "capex_from_yahoo"
+      "capex_checked"
     ]
   },
   "EFX": {
@@ -16963,22 +17083,34 @@
     ]
   },
   "EIX": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 7.097,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 6.965,
+    "capex": 7.097,
+    "free_cash_flow": -0.244,
+    "interest_paid": 1.922,
+    "total_cash": 0.171,
+    "total_debt": 41.596,
+    "net_debt": 41.425,
+    "shares_outstanding": 0.385,
     "fcf_history": [
       [
         "2007-12-31",
-        0.418
+        0.211
       ],
       [
         "2008-12-31",
-        -0.563
+        -0.645
       ],
       [
         "2009-12-31",
-        -0.237
+        -0.282
       ],
       [
         "2010-12-31",
@@ -16986,7 +17118,7 @@
       ],
       [
         "2011-12-31",
-        -0.216
+        -0.275
       ],
       [
         "2012-12-31",
@@ -17026,37 +17158,25 @@
       ],
       [
         "2021-12-31",
-        -5.494
+        -5.6
       ],
       [
         "2022-12-31",
-        -2.562
+        -2.672
       ],
       [
         "2023-12-31",
-        -2.047
+        -2.164
       ],
       [
         "2024-12-31",
-        -0.693
+        -0.861
       ],
       [
         "2025-12-31",
-        -0.715
+        -0.851
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": -0.132,
-    "interest_paid": 1.922,
-    "net_debt": 41.425,
-    "operating_cash_flow": 6.965,
-    "schema": 5,
-    "shares_outstanding": 0.385,
-    "source": "SEC EDGAR",
-    "total_cash": 0.171,
-    "total_debt": 41.596,
     "warnings": []
   },
   "EL": {
@@ -17153,10 +17273,22 @@
     "warnings": []
   },
   "ELV": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.082,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-21",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 7.596,
+    "capex": 1.082,
+    "free_cash_flow": 6.514,
+    "interest_paid": 1.41,
+    "total_cash": 10.348,
+    "total_debt": 30.757,
+    "net_debt": 20.409,
+    "shares_outstanding": 0.216,
     "fcf_history": [
       [
         "2007-12-31",
@@ -17224,7 +17356,7 @@
       ],
       [
         "2023-12-31",
-        6.765
+        6.761
       ],
       [
         "2024-12-31",
@@ -17235,18 +17367,6 @@
         3.174
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-21",
-    "free_cash_flow": 6.514,
-    "interest_paid": 1.41,
-    "net_debt": 20.409,
-    "operating_cash_flow": 7.596,
-    "schema": 5,
-    "shares_outstanding": 0.216,
-    "source": "SEC EDGAR",
-    "total_cash": 10.348,
-    "total_debt": 30.757,
     "warnings": []
   },
   "EMA.TO": {
@@ -19477,22 +19597,34 @@
     "warnings": []
   },
   "FCX": {
-    "balance_sheet_date": "2026-06-30",
-    "capex": 4.494,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-02-13",
     "fcf_basis": "FY",
+    "fcf_period_end": "2025-12-31",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 5.61,
+    "capex": 4.494,
+    "free_cash_flow": -0.832,
+    "interest_paid": 0.256,
+    "total_cash": 4.335,
+    "total_debt": 9.398,
+    "net_debt": 5.063,
+    "shares_outstanding": 1.435,
     "fcf_history": [
       [
         "2011-12-31",
-        4.086
+        2.899
       ],
       [
         "2012-12-31",
-        0.28
+        -0.659
       ],
       [
         "2013-12-31",
-        0.853
+        0.092
       ],
       [
         "2014-12-31",
@@ -19508,11 +19640,11 @@
       ],
       [
         "2017-12-31",
-        3.256
+        2.978
       ],
       [
         "2018-12-31",
-        1.892
+        1.6
       ],
       [
         "2019-12-31",
@@ -19520,41 +19652,29 @@
       ],
       [
         "2020-12-31",
-        1.056
+        0.79
       ],
       [
         "2021-12-31",
-        5.6
+        4.541
       ],
       [
         "2022-12-31",
-        1.67
+        0.659
       ],
       [
         "2023-12-31",
-        0.455
+        -1.448
       ],
       [
         "2024-12-31",
-        2.352
+        -0.158
       ],
       [
         "2025-12-31",
-        1.116
+        -0.832
       ]
     ],
-    "fcf_period_end": "2025-12-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-02-13",
-    "free_cash_flow": 1.116,
-    "interest_paid": 0.256,
-    "net_debt": 5.306,
-    "operating_cash_flow": 5.61,
-    "schema": 5,
-    "shares_outstanding": 1.436,
-    "source": "SEC EDGAR",
-    "total_cash": 4.08,
-    "total_debt": 9.386,
     "warnings": []
   },
   "FDS": {
@@ -20384,10 +20504,22 @@
     "warnings": []
   },
   "FIX": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.566,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-22",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 3.007,
+    "capex": 0.566,
+    "free_cash_flow": 2.441,
+    "interest_paid": 0.008,
+    "total_cash": 2.158,
+    "total_debt": 0.05,
+    "net_debt": -2.108,
+    "shares_outstanding": 0.035,
     "fcf_history": [
       [
         "2009-12-31",
@@ -20407,15 +20539,15 @@
       ],
       [
         "2013-12-31",
-        0.021
+        0.02
       ],
       [
         "2014-12-31",
-        0.023
+        0.018
       ],
       [
         "2015-12-31",
-        0.077
+        0.069
       ],
       [
         "2016-12-31",
@@ -20458,18 +20590,6 @@
         1.031
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-22",
-    "free_cash_flow": 2.441,
-    "interest_paid": 0.008,
-    "net_debt": -2.108,
-    "operating_cash_flow": 3.007,
-    "schema": 5,
-    "shares_outstanding": 0.035,
-    "source": "SEC EDGAR",
-    "total_cash": 2.158,
-    "total_debt": 0.05,
     "warnings": []
   },
   "FLEX": {
@@ -20859,10 +20979,22 @@
     "warnings": []
   },
   "FRT": {
-    "balance_sheet_date": "2026-03-31",
-    "capex": 0.302,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-05-01",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-03-31",
+    "balance_sheet_date": "2026-03-31",
+    "operating_cash_flow": 0.628,
+    "capex": 0.305,
+    "free_cash_flow": 0.323,
+    "interest_paid": 0.178,
+    "total_cash": 0.116,
+    "total_debt": 4.964,
+    "net_debt": 4.848,
+    "shares_outstanding": 0.086,
     "fcf_history": [
       [
         "2022-12-31",
@@ -20881,18 +21013,6 @@
         0.331
       ]
     ],
-    "fcf_period_end": "2026-03-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-05-01",
-    "free_cash_flow": 0.326,
-    "interest_paid": 0.178,
-    "net_debt": 4.848,
-    "operating_cash_flow": 0.628,
-    "schema": 5,
-    "shares_outstanding": 0.086,
-    "source": "SEC EDGAR",
-    "total_cash": 0.116,
-    "total_debt": 4.964,
     "warnings": [
       "capex_from_yahoo"
     ]
@@ -21947,100 +22067,100 @@
     "warnings": []
   },
   "GIS": {
-    "balance_sheet_date": "2026-08-30",
-    "capex": 0.521,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-09-23",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-08-30",
+    "balance_sheet_date": "2026-08-30",
+    "operating_cash_flow": 2.067,
+    "capex": 0.521,
+    "free_cash_flow": 1.542,
+    "interest_paid": 0.541,
+    "total_cash": 0.433,
+    "total_debt": 13.671,
+    "net_debt": 13.238,
+    "shares_outstanding": 0.535,
     "fcf_history": [
       [
         "2008-05-25",
-        1.208
+        1.185
       ],
       [
         "2009-05-31",
-        1.266
+        1.256
       ],
       [
         "2010-05-30",
-        1.531
+        1.527
       ],
       [
         "2011-05-29",
-        0.882
+        0.877
       ],
       [
         "2012-05-27",
-        1.731
+        1.724
       ],
       [
         "2013-05-26",
-        2.312
+        2.304
       ],
       [
         "2014-05-25",
-        1.877
+        1.841
       ],
       [
         "2015-05-31",
-        1.83
+        1.792
       ],
       [
         "2016-05-29",
-        2.035
+        1.996
       ],
       [
         "2017-05-28",
-        1.731
+        1.687
       ],
       [
         "2018-05-27",
-        2.218
+        2.186
       ],
       [
         "2019-05-26",
-        2.269
+        2.236
       ],
       [
         "2020-05-31",
-        3.215
+        3.186
       ],
       [
         "2021-05-30",
-        2.452
+        2.446
       ],
       [
         "2022-05-29",
-        2.747
+        2.72
       ],
       [
         "2023-05-28",
-        2.089
+        2.073
       ],
       [
         "2024-05-26",
-        2.529
+        2.506
       ],
       [
         "2025-05-25",
-        2.293
+        2.269
       ],
       [
         "2026-05-31",
-        1.626
+        1.624
       ]
     ],
-    "fcf_period_end": "2026-08-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-09-23",
-    "free_cash_flow": 1.546,
-    "interest_paid": 0.541,
-    "net_debt": 13.238,
-    "operating_cash_flow": 2.067,
-    "schema": 5,
-    "shares_outstanding": 0.535,
-    "source": "SEC EDGAR",
-    "total_cash": 0.433,
-    "total_debt": 13.671,
     "warnings": []
   },
   "GKOS": {
@@ -23506,10 +23626,22 @@
     "warnings": []
   },
   "HIG": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.169,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-02-20",
     "fcf_basis": "FY",
+    "fcf_period_end": "2025-12-31",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 5.922,
+    "capex": 0.169,
+    "free_cash_flow": 5.753,
+    "interest_paid": 0.206,
+    "total_cash": 0.178,
+    "total_debt": 4.375,
+    "net_debt": 4.197,
+    "shares_outstanding": 0.267,
     "fcf_history": [
       [
         "2012-12-31",
@@ -23568,18 +23700,6 @@
         5.753
       ]
     ],
-    "fcf_period_end": "2025-12-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-02-20",
-    "free_cash_flow": 5.753,
-    "interest_paid": 0.206,
-    "net_debt": 4.197,
-    "operating_cash_flow": 5.922,
-    "schema": 5,
-    "shares_outstanding": 0.267,
-    "source": "SEC EDGAR",
-    "total_cash": 0.178,
-    "total_debt": 4.375,
     "warnings": []
   },
   "HII": {
@@ -23772,92 +23892,100 @@
     ]
   },
   "HON": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.98,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-22",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.947,
+    "capex": 0.98,
+    "free_cash_flow": 0.967,
+    "interest_paid": 1.3,
+    "total_cash": 5.694,
+    "total_debt": 16.593,
+    "net_debt": 10.899,
+    "shares_outstanding": 0.317,
     "fcf_history": [
       [
         "2007-12-31",
-        4.678
+        4.662
       ],
       [
         "2008-12-31",
-        2.907
+        2.887
       ],
       [
         "2009-12-31",
-        3.341
+        3.305
       ],
       [
         "2010-12-31",
-        3.559
+        3.546
       ],
       [
         "2011-12-31",
-        2.043
+        2.036
       ],
       [
         "2012-12-31",
-        2.633
+        2.628
+      ],
+      [
+        "2013-12-31",
+        3.35
+      ],
+      [
+        "2014-12-31",
+        3.896
       ],
       [
         "2015-12-31",
-        4.446
+        4.367
       ],
       [
         "2016-12-31",
-        4.403
+        4.366
       ],
       [
         "2017-12-31",
-        4.935
+        4.892
       ],
       [
         "2018-12-31",
-        5.606
+        5.543
       ],
       [
         "2019-12-31",
-        6.058
+        5.971
       ],
       [
         "2020-12-31",
-        5.302
+        5.216
       ],
       [
         "2021-12-31",
-        5.143
+        5.075
       ],
       [
         "2022-12-31",
-        4.508
+        4.507
       ],
       [
         "2023-12-31",
-        4.599
+        4.585
       ],
       [
         "2024-12-31",
-        5.226
+        5.191
       ],
       [
         "2025-12-31",
-        5.422
+        5.379
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-22",
-    "free_cash_flow": 0.967,
-    "interest_paid": 1.3,
-    "net_debt": 10.899,
-    "operating_cash_flow": 1.947,
-    "schema": 5,
-    "shares_outstanding": 0.317,
-    "source": "SEC EDGAR",
-    "total_cash": 5.694,
-    "total_debt": 16.593,
     "warnings": []
   },
   "HONA": {
@@ -24602,10 +24730,22 @@
     "warnings": []
   },
   "HUM": {
-    "balance_sheet_date": "2026-03-31",
-    "capex": 0.572,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-11-06",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 3.731,
+    "capex": 0.592,
+    "free_cash_flow": 3.123,
+    "interest_paid": 0.672,
+    "total_cash": 6.935,
+    "total_debt": 11.555,
+    "net_debt": 4.62,
+    "shares_outstanding": 0.12,
     "fcf_history": [
       [
         "2007-12-31",
@@ -24665,7 +24805,7 @@
       ],
       [
         "2021-12-31",
-        0.92
+        0.919
       ],
       [
         "2022-12-31",
@@ -24677,52 +24817,52 @@
       ],
       [
         "2024-12-31",
-        2.391
+        2.384
       ],
       [
         "2025-12-31",
-        0.375
+        0.36
       ]
     ],
-    "fcf_period_end": "2026-03-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-04-29",
-    "free_cash_flow": 1.272,
-    "interest_paid": 0.627,
-    "net_debt": 7.323,
-    "operating_cash_flow": 1.844,
-    "schema": 5,
-    "shares_outstanding": 0.12,
-    "source": "SEC EDGAR",
-    "total_cash": 4.951,
-    "total_debt": 12.274,
     "warnings": []
   },
   "HWM": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.469,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 2.399,
+    "capex": 0.469,
+    "free_cash_flow": 1.93,
+    "interest_paid": 0.157,
+    "total_cash": 0.507,
+    "total_debt": 4.443,
+    "net_debt": 3.936,
+    "shares_outstanding": 0.398,
     "fcf_history": [
       [
         "2007-12-31",
-        -0.503
+        -0.868
       ],
       [
         "2008-12-31",
-        -2.179
+        -2.4
       ],
       [
         "2009-12-31",
-        -0.252
+        -0.313
       ],
       [
         "2010-12-31",
-        1.246
+        1.108
       ],
       [
         "2011-12-31",
-        0.906
+        0.712
       ],
       [
         "2012-12-31",
@@ -24730,7 +24870,7 @@
       ],
       [
         "2013-12-31",
-        0.385
+        0.344
       ],
       [
         "2014-12-31",
@@ -24738,7 +24878,7 @@
       ],
       [
         "2015-12-31",
-        0.402
+        0.277
       ],
       [
         "2016-12-31",
@@ -24781,18 +24921,6 @@
         1.431
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 1.93,
-    "interest_paid": 0.157,
-    "net_debt": 3.936,
-    "operating_cash_flow": 2.399,
-    "schema": 5,
-    "shares_outstanding": 0.398,
-    "source": "SEC EDGAR",
-    "total_cash": 0.507,
-    "total_debt": 4.443,
     "warnings": []
   },
   "IAG.AX": {
@@ -24935,26 +25063,54 @@
     ]
   },
   "IBM": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.175,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-22",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 15.831,
+    "capex": 1.175,
+    "free_cash_flow": 14.656,
+    "interest_paid": 2.042,
+    "total_cash": 9.233,
+    "total_debt": 70.826,
+    "net_debt": 61.593,
+    "shares_outstanding": 0.945,
     "fcf_history": [
       [
+        "2007-12-31",
+        11.464
+      ],
+      [
         "2008-12-31",
-        14.641
+        14.627
       ],
       [
         "2009-12-31",
-        17.326
+        17.321
       ],
       [
         "2010-12-31",
-        15.364
+        15.355
+      ],
+      [
+        "2011-12-31",
+        15.732
+      ],
+      [
+        "2012-12-31",
+        15.493
+      ],
+      [
+        "2013-12-31",
+        13.855
       ],
       [
         "2014-12-31",
-        13.128
+        13.122
       ],
       [
         "2015-12-31",
@@ -25001,18 +25157,6 @@
         12.102
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-22",
-    "free_cash_flow": 14.656,
-    "interest_paid": 2.042,
-    "net_debt": 61.593,
-    "operating_cash_flow": 15.831,
-    "schema": 5,
-    "shares_outstanding": 0.945,
-    "source": "SEC EDGAR",
-    "total_cash": 9.233,
-    "total_debt": 70.826,
     "warnings": []
   },
   "ICE": {
@@ -26439,10 +26583,22 @@
     "warnings": []
   },
   "ISRG": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.491,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-21",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 4.09,
+    "capex": 0.491,
+    "free_cash_flow": 3.582,
+    "interest_paid": null,
+    "total_cash": 2.978,
+    "total_debt": 0.087,
+    "net_debt": -2.891,
+    "shares_outstanding": 0.347,
     "fcf_history": [
       [
         "2007-12-31",
@@ -26494,45 +26650,33 @@
       ],
       [
         "2019-12-31",
-        1.173
+        1.17
       ],
       [
         "2020-12-31",
-        1.143
+        1.137
       ],
       [
         "2021-12-31",
-        1.75
+        1.726
       ],
       [
         "2022-12-31",
-        0.958
+        0.936
       ],
       [
         "2023-12-31",
-        0.75
+        0.73
       ],
       [
         "2024-12-31",
-        1.304
+        1.289
       ],
       [
         "2025-12-31",
-        2.491
+        2.47
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-21",
-    "free_cash_flow": 3.598,
-    "interest_paid": null,
-    "net_debt": -2.891,
-    "operating_cash_flow": 4.09,
-    "schema": 5,
-    "shares_outstanding": 0.347,
-    "source": "SEC EDGAR",
-    "total_cash": 2.978,
-    "total_debt": 0.087,
     "warnings": [
       "debt_from_yahoo"
     ]
@@ -27043,10 +27187,22 @@
     "warnings": []
   },
   "JBHT": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.528,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-23",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.494,
+    "capex": 0.528,
+    "free_cash_flow": 0.966,
+    "interest_paid": 0.068,
+    "total_cash": 0.004,
+    "total_debt": 1.124,
+    "net_debt": 1.12,
+    "shares_outstanding": 0.093,
     "fcf_history": [
       [
         "2008-12-31",
@@ -27121,18 +27277,6 @@
         0.948
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-23",
-    "free_cash_flow": 0.966,
-    "interest_paid": 0.068,
-    "net_debt": 1.12,
-    "operating_cash_flow": 1.494,
-    "schema": 5,
-    "shares_outstanding": 0.093,
-    "source": "SEC EDGAR",
-    "total_cash": 0.004,
-    "total_debt": 1.124,
     "warnings": []
   },
   "JBL": {
@@ -28125,36 +28269,36 @@
     "warnings": []
   },
   "KIM": {
-    "balance_sheet_date": "2026-06-30",
-    "capex": 0.018,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-02-20",
     "fcf_basis": "FY",
+    "fcf_period_end": "2025-12-31",
+    "balance_sheet_date": "2026-06-30",
+    "operating_cash_flow": 1.12,
+    "capex": 0.018,
+    "free_cash_flow": 1.102,
+    "interest_paid": 0.319,
+    "total_cash": 0.699,
+    "total_debt": 7.719,
+    "net_debt": 7.019,
+    "shares_outstanding": 0.671,
     "fcf_history": [
       [
         "2009-12-31",
-        -0.552
+        -0.562
       ],
       [
         "2010-12-31",
-        0.229
+        0.21
       ],
       [
         "2025-12-31",
         1.102
       ]
     ],
-    "fcf_period_end": "2025-12-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-02-20",
-    "free_cash_flow": 1.102,
-    "interest_paid": 0.319,
-    "net_debt": 7.019,
-    "operating_cash_flow": 1.12,
-    "schema": 5,
-    "shares_outstanding": 0.671,
-    "source": "SEC EDGAR",
-    "total_cash": 0.699,
-    "total_debt": 7.719,
     "warnings": []
   },
   "KKR": {
@@ -28529,10 +28673,22 @@
     "warnings": []
   },
   "KMX": {
-    "balance_sheet_date": "2026-08-31",
-    "capex": 0.453,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-09-30",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-08-31",
+    "balance_sheet_date": "2026-08-31",
+    "operating_cash_flow": 1.599,
+    "capex": 0.453,
+    "free_cash_flow": 1.146,
+    "interest_paid": 0.106,
+    "total_cash": 0.171,
+    "total_debt": 16.786,
+    "net_debt": 16.615,
+    "shares_outstanding": 0.142,
     "fcf_history": [
       [
         "2009-02-28",
@@ -28549,6 +28705,26 @@
       [
         "2012-02-29",
         -0.235
+      ],
+      [
+        "2013-02-28",
+        -1.014
+      ],
+      [
+        "2014-02-28",
+        -0.923
+      ],
+      [
+        "2015-02-28",
+        -1.278
+      ],
+      [
+        "2016-02-29",
+        -0.432
+      ],
+      [
+        "2017-02-28",
+        -0.873
       ],
       [
         "2018-02-28",
@@ -28587,89 +28763,89 @@
         1.243
       ]
     ],
-    "fcf_period_end": "2026-08-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-09-30",
-    "free_cash_flow": 1.146,
-    "interest_paid": 0.106,
-    "net_debt": 16.615,
-    "operating_cash_flow": 1.599,
-    "schema": 5,
-    "shares_outstanding": 0.142,
-    "source": "SEC EDGAR",
-    "total_cash": 0.171,
-    "total_debt": 16.786,
     "warnings": []
   },
   "KO": {
-    "balance_sheet_date": "2026-10-02",
-    "capex": 1.945,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-28",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-10-02",
+    "balance_sheet_date": "2026-10-02",
+    "operating_cash_flow": 16.227,
+    "capex": 1.945,
+    "free_cash_flow": 14.135,
+    "interest_paid": 1.724,
+    "total_cash": 13.454,
+    "total_debt": 41.796,
+    "net_debt": 28.342,
+    "shares_outstanding": 4.302,
     "fcf_history": [
       [
         "2007-12-31",
-        5.502
+        5.456
       ],
       [
         "2008-12-31",
-        5.603
+        5.536
       ],
       [
         "2009-12-31",
-        6.193
+        6.111
       ],
       [
         "2010-12-31",
-        7.317
+        7.267
       ],
       [
         "2011-12-31",
-        6.554
+        6.492
       ],
       [
         "2012-12-31",
-        7.865
+        7.798
       ],
       [
         "2013-12-31",
-        7.992
+        7.95
       ],
       [
         "2014-12-31",
-        8.209
+        8.183
       ],
       [
         "2015-12-31",
-        7.975
+        7.96
       ],
       [
         "2016-12-31",
-        6.53
+        6.507
       ],
       [
         "2017-12-31",
-        5.291
+        5.256
       ],
       [
         "2018-12-31",
-        6.079
+        6.037
       ],
       [
         "2019-12-31",
-        8.417
+        8.352
       ],
       [
         "2020-12-31",
-        8.667
+        8.646
       ],
       [
         "2021-12-31",
-        11.258
+        11.225
       ],
       [
         "2022-12-31",
-        9.534
+        9.505
       ],
       [
         "2023-12-31",
@@ -28677,25 +28853,13 @@
       ],
       [
         "2024-12-31",
-        4.741
+        4.723
       ],
       [
         "2025-12-31",
-        5.296
+        5.266
       ]
     ],
-    "fcf_period_end": "2026-10-02",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-28",
-    "free_cash_flow": 14.282,
-    "interest_paid": 1.724,
-    "net_debt": 28.342,
-    "operating_cash_flow": 16.227,
-    "schema": 5,
-    "shares_outstanding": 4.302,
-    "source": "SEC EDGAR",
-    "total_cash": 13.454,
-    "total_debt": 41.796,
     "warnings": []
   },
   "KR": {
@@ -29587,7 +29751,7 @@
     "schema": 5,
     "source": "SEC EDGAR",
     "currency": "USD",
-    "fetched_at": "2026-10-29",
+    "fetched_at": "2026-12-02",
     "filed": "2026-10-29",
     "fcf_basis": "TTM",
     "fcf_period_end": "2026-09-30",
@@ -30285,10 +30449,22 @@
     "warnings": []
   },
   "LTH": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.117,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 0.91,
+    "capex": 1.117,
+    "free_cash_flow": -0.206,
+    "interest_paid": 0.069,
+    "total_cash": 0.286,
+    "total_debt": 1.492,
+    "net_debt": 1.206,
+    "shares_outstanding": 0.225,
     "fcf_history": [
       [
         "2019-12-31",
@@ -30319,18 +30495,6 @@
         -0.021
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": -0.206,
-    "interest_paid": 0.069,
-    "net_debt": 1.206,
-    "operating_cash_flow": 0.91,
-    "schema": 5,
-    "shares_outstanding": 0.225,
-    "source": "SEC EDGAR",
-    "total_cash": 0.286,
-    "total_debt": 1.492,
     "warnings": []
   },
   "LULU": {
@@ -30597,30 +30761,42 @@
     "warnings": []
   },
   "LW": {
-    "balance_sheet_date": "2026-08-30",
-    "capex": 0.414,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-06",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-08-30",
+    "balance_sheet_date": "2026-08-30",
+    "operating_cash_flow": 0.826,
+    "capex": 0.414,
+    "free_cash_flow": 0.412,
+    "interest_paid": 0.197,
+    "total_cash": 0.166,
+    "total_debt": 3.929,
+    "net_debt": 3.762,
+    "shares_outstanding": 0.138,
     "fcf_history": [
       [
         "2015-05-31",
-        0.239
-      ],
-      [
-        "2016-05-29",
         0.23
       ],
       [
+        "2016-05-29",
+        0.221
+      ],
+      [
         "2017-05-28",
-        0.16
+        0.146
       ],
       [
         "2018-05-27",
-        0.174
+        0.158
       ],
       [
         "2019-05-26",
-        0.347
+        0.338
       ],
       [
         "2020-05-31",
@@ -30651,18 +30827,6 @@
         0.54
       ]
     ],
-    "fcf_period_end": "2026-08-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-06",
-    "free_cash_flow": 0.412,
-    "interest_paid": 0.197,
-    "net_debt": 3.762,
-    "operating_cash_flow": 0.826,
-    "schema": 5,
-    "shares_outstanding": 0.138,
-    "source": "SEC EDGAR",
-    "total_cash": 0.166,
-    "total_debt": 3.929,
     "warnings": []
   },
   "LYB": {
@@ -31140,18 +31304,30 @@
     "warnings": []
   },
   "MAS": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.163,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-28",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.206,
+    "capex": 0.163,
+    "free_cash_flow": 0.991,
+    "interest_paid": 0.1,
+    "total_cash": 0.61,
+    "total_debt": 3.245,
+    "net_debt": 2.635,
+    "shares_outstanding": 0.193,
     "fcf_history": [
       [
         "2007-12-31",
-        1.022
+        0.985
       ],
       [
         "2008-12-31",
-        0.597
+        0.558
       ],
       [
         "2009-12-31",
@@ -31159,81 +31335,69 @@
       ],
       [
         "2010-12-31",
-        0.328
+        0.287
       ],
       [
         "2011-12-31",
-        0.088
+        0.046
       ],
       [
         "2012-12-31",
-        0.162
+        0.127
       ],
       [
         "2013-12-31",
-        0.519
+        0.478
       ],
       [
         "2014-12-31",
-        0.474
+        0.427
       ],
       [
         "2015-12-31",
-        0.652
+        0.613
       ],
       [
         "2016-12-31",
-        0.609
+        0.566
       ],
       [
         "2017-12-31",
-        0.578
+        0.531
       ],
       [
         "2018-12-31",
-        0.813
+        0.763
       ],
       [
         "2019-12-31",
-        0.671
+        0.626
       ],
       [
         "2020-12-31",
-        0.839
+        0.787
       ],
       [
         "2021-12-31",
-        0.802
+        0.734
       ],
       [
         "2022-12-31",
-        0.616
+        0.555
       ],
       [
         "2023-12-31",
-        1.17
+        1.118
       ],
       [
         "2024-12-31",
-        0.907
+        0.855
       ],
       [
         "2025-12-31",
-        0.866
+        0.818
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-28",
-    "free_cash_flow": 1.043,
-    "interest_paid": 0.1,
-    "net_debt": 2.635,
-    "operating_cash_flow": 1.206,
-    "schema": 5,
-    "shares_outstanding": 0.193,
-    "source": "SEC EDGAR",
-    "total_cash": 0.61,
-    "total_debt": 3.245,
     "warnings": []
   },
   "MATX": {
@@ -31650,100 +31814,100 @@
     "warnings": []
   },
   "MDLZ": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.345,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 5.003,
+    "capex": 1.345,
+    "free_cash_flow": 3.643,
+    "interest_paid": 0.57,
+    "total_cash": 1.666,
+    "total_debt": 21.743,
+    "net_debt": 20.077,
+    "shares_outstanding": 1.266,
     "fcf_history": [
       [
         "2007-12-31",
-        2.33
+        2.327
       ],
       [
         "2008-12-31",
-        2.774
+        2.765
       ],
       [
         "2009-12-31",
-        3.754
+        3.747
       ],
       [
         "2010-12-31",
-        2.087
+        2.062
       ],
       [
         "2011-12-31",
-        2.749
+        2.729
       ],
       [
         "2012-12-31",
-        2.313
+        2.286
       ],
       [
         "2013-12-31",
-        4.788
+        4.768
       ],
       [
         "2014-12-31",
-        1.92
+        1.903
       ],
       [
         "2015-12-31",
-        2.214
+        2.19
       ],
       [
         "2016-12-31",
-        1.614
+        1.604
       ],
       [
         "2017-12-31",
-        1.579
+        1.565
       ],
       [
         "2018-12-31",
-        2.853
+        2.839
       ],
       [
         "2019-12-31",
-        3.04
+        3.025
       ],
       [
         "2020-12-31",
-        3.101
+        3.087
       ],
       [
         "2021-12-31",
-        3.176
+        3.162
       ],
       [
         "2022-12-31",
-        3.002
+        2.993
       ],
       [
         "2023-12-31",
-        3.602
+        3.593
       ],
       [
         "2024-12-31",
-        3.523
+        3.511
       ],
       [
         "2025-12-31",
-        3.235
+        3.22
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 3.658,
-    "interest_paid": 0.57,
-    "net_debt": 20.077,
-    "operating_cash_flow": 5.003,
-    "schema": 5,
-    "shares_outstanding": 1.266,
-    "source": "SEC EDGAR",
-    "total_cash": 1.666,
-    "total_debt": 21.743,
     "warnings": []
   },
   "MDT": {
@@ -32106,10 +32270,22 @@
     "warnings": []
   },
   "MGM": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.914,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-28",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 2.314,
+    "capex": 0.914,
+    "free_cash_flow": 1.174,
+    "interest_paid": 0.383,
+    "total_cash": 2.396,
+    "total_debt": 5.669,
+    "net_debt": 3.273,
+    "shares_outstanding": 0.253,
     "fcf_history": [
       [
         "2008-12-31",
@@ -32124,20 +32300,36 @@
         0.297
       ],
       [
+        "2011-12-31",
+        0.254
+      ],
+      [
+        "2012-12-31",
+        0.336
+      ],
+      [
+        "2013-12-31",
+        0.535
+      ],
+      [
+        "2014-12-31",
+        -0.018
+      ],
+      [
         "2016-12-31",
-        -0.729
+        -0.864
       ],
       [
         "2017-12-31",
-        0.342
+        0.206
       ],
       [
         "2018-12-31",
-        0.236
+        0.119
       ],
       [
         "2019-12-31",
-        1.071
+        0.906
       ],
       [
         "2020-12-31",
@@ -32153,29 +32345,17 @@
       ],
       [
         "2023-12-31",
-        1.759
+        1.586
       ],
       [
         "2024-12-31",
-        1.212
+        0.894
       ],
       [
         "2025-12-31",
-        1.46
+        1.145
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-28",
-    "free_cash_flow": 1.4,
-    "interest_paid": 0.383,
-    "net_debt": 3.273,
-    "operating_cash_flow": 2.314,
-    "schema": 5,
-    "shares_outstanding": 0.253,
-    "source": "SEC EDGAR",
-    "total_cash": 2.396,
-    "total_debt": 5.669,
     "warnings": []
   },
   "MKC": {
@@ -32489,34 +32669,46 @@
     ]
   },
   "MO": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.351,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 9.422,
+    "capex": 0.351,
+    "free_cash_flow": 9.071,
+    "interest_paid": 1.114,
+    "total_cash": 2.697,
+    "total_debt": 24.061,
+    "net_debt": 21.364,
+    "shares_outstanding": 1.663,
     "fcf_history": [
       [
         "2007-12-31",
-        9.93
+        9.579
       ],
       [
         "2008-12-31",
-        4.64
+        4.579
       ],
       [
         "2009-12-31",
-        3.17
+        3.168
       ],
       [
         "2010-12-31",
-        2.599
+        2.597
       ],
       [
         "2011-12-31",
-        3.508
+        3.505
       ],
       [
         "2012-12-31",
-        3.779
+        3.776
       ],
       [
         "2013-12-31",
@@ -32528,19 +32720,19 @@
       ],
       [
         "2015-12-31",
-        5.614
+        5.612
       ],
       [
         "2016-12-31",
-        3.637
+        3.632
       ],
       [
         "2017-12-31",
-        4.702
+        4.697
       ],
       [
         "2018-12-31",
-        8.153
+        8.149
       ],
       [
         "2019-12-31",
@@ -32571,18 +32763,6 @@
         9.074
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 9.071,
-    "interest_paid": 1.114,
-    "net_debt": 21.364,
-    "operating_cash_flow": 9.422,
-    "schema": 5,
-    "shares_outstanding": 1.663,
-    "source": "SEC EDGAR",
-    "total_cash": 2.697,
-    "total_debt": 24.061,
     "warnings": []
   },
   "MOS": {
@@ -33240,10 +33420,22 @@
     ]
   },
   "MSCI": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.04,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-20",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.615,
+    "capex": 0.04,
+    "free_cash_flow": 1.575,
+    "interest_paid": 0.273,
+    "total_cash": 0.261,
+    "total_debt": 6.717,
+    "net_debt": 6.456,
+    "shares_outstanding": 0.071,
     "fcf_history": [
       [
         "2008-11-30",
@@ -33318,18 +33510,6 @@
         1.549
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-20",
-    "free_cash_flow": 1.575,
-    "interest_paid": 0.273,
-    "net_debt": 6.456,
-    "operating_cash_flow": 1.615,
-    "schema": 5,
-    "shares_outstanding": 0.071,
-    "source": "SEC EDGAR",
-    "total_cash": 0.261,
-    "total_debt": 6.717,
     "warnings": []
   },
   "MSFT": {
@@ -33987,10 +34167,22 @@
     "warnings": []
   },
   "MU": {
-    "balance_sheet_date": "2026-09-03",
-    "capex": 30.712,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-09",
     "fcf_basis": "FY",
+    "fcf_period_end": "2026-09-03",
+    "balance_sheet_date": "2026-09-03",
+    "operating_cash_flow": 89.675,
+    "capex": 30.712,
+    "free_cash_flow": 58.963,
+    "interest_paid": 0.197,
+    "total_cash": 38.364,
+    "total_debt": 2.792,
+    "net_debt": -35.572,
+    "shares_outstanding": 1.131,
     "fcf_history": [
       [
         "2009-09-03",
@@ -33998,15 +34190,23 @@
       ],
       [
         "2010-09-02",
-        2.48
+        2.43
       ],
       [
         "2011-09-01",
-        -0.066
+        -0.089
       ],
       [
         "2012-08-30",
-        0.415
+        0.414
+      ],
+      [
+        "2013-08-29",
+        0.365
+      ],
+      [
+        "2014-08-28",
+        2.558
       ],
       [
         "2015-09-03",
@@ -34014,23 +34214,23 @@
       ],
       [
         "2016-09-01",
-        -2.649
+        -2.65
       ],
       [
         "2017-08-31",
-        3.419
+        3.418
       ],
       [
         "2018-08-30",
-        8.521
+        8.518
       ],
       [
         "2019-08-29",
-        3.409
+        3.364
       ],
       [
         "2020-09-03",
-        0.083
+        0.06
       ],
       [
         "2021-09-02",
@@ -34057,18 +34257,6 @@
         58.963
       ]
     ],
-    "fcf_period_end": "2026-09-03",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-09",
-    "free_cash_flow": 58.963,
-    "interest_paid": 0.197,
-    "net_debt": -35.572,
-    "operating_cash_flow": 89.675,
-    "schema": 5,
-    "shares_outstanding": 1.131,
-    "source": "SEC EDGAR",
-    "total_cash": 38.364,
-    "total_debt": 2.792,
     "warnings": []
   },
   "MUFG": {
@@ -37495,10 +37683,22 @@
     "warnings": []
   },
   "PAYX": {
-    "balance_sheet_date": "2026-08-31",
-    "capex": 0.235,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-09-24",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-08-31",
+    "balance_sheet_date": "2026-08-31",
+    "operating_cash_flow": 2.252,
+    "capex": 0.235,
+    "free_cash_flow": 2.017,
+    "interest_paid": 0.268,
+    "total_cash": 0.601,
+    "total_debt": 4.558,
+    "net_debt": 3.957,
+    "shares_outstanding": 0.356,
     "fcf_history": [
       [
         "2008-05-31",
@@ -37527,6 +37727,10 @@
       [
         "2014-05-31",
         0.797
+      ],
+      [
+        "2015-05-31",
+        0.792
       ],
       [
         "2016-05-31",
@@ -37573,18 +37777,6 @@
         2.322
       ]
     ],
-    "fcf_period_end": "2026-08-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-09-24",
-    "free_cash_flow": 2.017,
-    "interest_paid": 0.268,
-    "net_debt": 3.957,
-    "operating_cash_flow": 2.252,
-    "schema": 5,
-    "shares_outstanding": 0.356,
-    "source": "SEC EDGAR",
-    "total_cash": 0.601,
-    "total_debt": 4.558,
     "warnings": []
   },
   "PCAR": {
@@ -38177,10 +38369,22 @@
     "warnings": []
   },
   "PFG": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.16,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 5.535,
+    "capex": 0.183,
+    "free_cash_flow": 5.352,
+    "interest_paid": 0.173,
+    "total_cash": 4.451,
+    "total_debt": 4.504,
+    "net_debt": 0.053,
+    "shares_outstanding": 0.212,
     "fcf_history": [
       [
         "2022-12-31",
@@ -38199,117 +38403,105 @@
         4.439
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 5.375,
-    "interest_paid": 0.173,
-    "net_debt": 0.053,
-    "operating_cash_flow": 5.535,
-    "schema": 5,
-    "shares_outstanding": 0.212,
-    "source": "SEC EDGAR",
-    "total_cash": 4.451,
-    "total_debt": 4.504,
     "warnings": [
       "capex_from_yahoo"
     ]
   },
   "PG": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 4.575,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-22",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 19.915,
+    "capex": 4.575,
+    "free_cash_flow": 15.247,
+    "interest_paid": 0.866,
+    "total_cash": 15.365,
+    "total_debt": 33.191,
+    "net_debt": 17.826,
+    "shares_outstanding": 2.318,
     "fcf_history": [
       [
         "2008-06-30",
-        11.962
+        11.884
       ],
       [
         "2009-06-30",
-        11.681
+        11.595
       ],
       [
         "2010-06-30",
-        13.064
+        12.954
       ],
       [
         "2011-06-30",
-        10.024
+        9.894
       ],
       [
         "2012-06-30",
-        9.32
+        9.172
       ],
       [
         "2013-06-30",
-        10.865
+        10.775
       ],
       [
         "2014-06-30",
-        10.11
+        9.968
       ],
       [
         "2015-06-30",
-        10.872
+        10.764
       ],
       [
         "2016-06-30",
-        12.121
+        12.025
       ],
       [
         "2017-06-30",
-        9.369
+        9.284
       ],
       [
         "2018-06-30",
-        11.15
+        11.039
       ],
       [
         "2019-06-30",
-        11.895
+        11.826
       ],
       [
         "2020-06-30",
-        14.33
+        14.254
       ],
       [
         "2021-06-30",
-        15.584
+        15.538
       ],
       [
         "2022-06-30",
-        13.567
+        13.516
       ],
       [
         "2023-06-30",
-        13.786
+        13.701
       ],
       [
         "2024-06-30",
-        16.524
+        16.429
       ],
       [
         "2025-06-30",
-        14.044
+        13.953
       ],
       [
         "2026-06-30",
-        15.147
+        15.049
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-22",
-    "free_cash_flow": 15.34,
-    "interest_paid": 0.866,
-    "net_debt": 17.826,
-    "operating_cash_flow": 19.915,
-    "schema": 5,
-    "shares_outstanding": 2.318,
-    "source": "SEC EDGAR",
-    "total_cash": 15.365,
-    "total_debt": 33.191,
     "warnings": []
   },
   "PGR": {
@@ -41509,10 +41701,22 @@
     ]
   },
   "ROL": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.026,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-22",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 0.697,
+    "capex": 0.026,
+    "free_cash_flow": 0.672,
+    "interest_paid": 0.035,
+    "total_cash": 0.129,
+    "total_debt": 0.727,
+    "net_debt": 0.598,
+    "shares_outstanding": 0.478,
     "fcf_history": [
       [
         "2008-12-31",
@@ -41525,6 +41729,26 @@
       [
         "2010-12-31",
         0.111
+      ],
+      [
+        "2011-12-31",
+        0.136
+      ],
+      [
+        "2012-12-31",
+        0.123
+      ],
+      [
+        "2013-12-31",
+        0.144
+      ],
+      [
+        "2014-12-31",
+        0.165
+      ],
+      [
+        "2015-12-31",
+        0.157
       ],
       [
         "2016-12-31",
@@ -41567,18 +41791,6 @@
         0.65
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-22",
-    "free_cash_flow": 0.672,
-    "interest_paid": 0.035,
-    "net_debt": 0.598,
-    "operating_cash_flow": 0.697,
-    "schema": 5,
-    "shares_outstanding": 0.478,
-    "source": "SEC EDGAR",
-    "total_cash": 0.129,
-    "total_debt": 0.727,
     "warnings": []
   },
   "ROP": {
@@ -43596,10 +43808,22 @@
     "warnings": []
   },
   "SNX": {
-    "balance_sheet_date": "2026-08-31",
-    "capex": 0.197,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-01",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-08-31",
+    "balance_sheet_date": "2026-08-31",
+    "operating_cash_flow": -0.618,
+    "capex": 0.197,
+    "free_cash_flow": -0.815,
+    "interest_paid": 0.374,
+    "total_cash": 0.749,
+    "total_debt": 5.522,
+    "net_debt": 4.772,
+    "shares_outstanding": 0.08,
     "fcf_history": [
       [
         "2020-11-30",
@@ -43626,18 +43850,6 @@
         1.389
       ]
     ],
-    "fcf_period_end": "2026-08-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-01",
-    "free_cash_flow": -0.815,
-    "interest_paid": 0.374,
-    "net_debt": 4.772,
-    "operating_cash_flow": -0.618,
-    "schema": 5,
-    "shares_outstanding": 0.08,
-    "source": "SEC EDGAR",
-    "total_cash": 0.749,
-    "total_debt": 5.522,
     "warnings": []
   },
   "SO": {
@@ -43971,10 +44183,22 @@
     "warnings": []
   },
   "SRE": {
-    "balance_sheet_date": "2026-03-31",
-    "capex": 10.737,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-05-07",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-03-31",
+    "balance_sheet_date": "2026-03-31",
+    "operating_cash_flow": 4.892,
+    "capex": 10.737,
+    "free_cash_flow": -5.845,
+    "interest_paid": 1.449,
+    "total_cash": 0.794,
+    "total_debt": 36.433,
+    "net_debt": 35.639,
+    "shares_outstanding": 0.654,
     "fcf_history": [
       [
         "2008-12-31",
@@ -43990,77 +44214,65 @@
       ],
       [
         "2011-12-31",
-        -0.977
+        -1.019
       ],
       [
         "2012-12-31",
-        -0.938
+        -0.993
       ],
       [
         "2013-12-31",
-        -0.788
+        -0.867
       ],
       [
         "2014-12-31",
-        -0.962
+        -1.062
       ],
       [
         "2015-12-31",
-        -0.258
+        -0.356
       ],
       [
         "2016-12-31",
-        -1.903
+        -2.051
       ],
       [
         "2017-12-31",
-        -0.08
+        -0.174
       ],
       [
         "2018-12-31",
-        -0.028
+        -0.104
       ],
       [
         "2019-12-31",
-        -0.62
+        -0.784
       ],
       [
         "2020-12-31",
-        -2.085
+        -2.257
       ],
       [
         "2021-12-31",
-        -1.173
+        -1.318
       ],
       [
         "2022-12-31",
-        -4.215
+        -4.361
       ],
       [
         "2023-12-31",
-        -2.179
+        -2.722
       ],
       [
         "2024-12-31",
-        -3.308
+        -3.946
       ],
       [
         "2025-12-31",
         -6.047
       ]
     ],
-    "fcf_period_end": "2026-03-31",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-05-07",
-    "free_cash_flow": -5.845,
-    "interest_paid": 1.449,
-    "net_debt": 35.639,
-    "operating_cash_flow": 4.892,
-    "schema": 5,
-    "shares_outstanding": 0.654,
-    "source": "SEC EDGAR",
-    "total_cash": 0.794,
-    "total_debt": 36.433,
     "warnings": []
   },
   "STE": {
@@ -44125,10 +44337,22 @@
     "warnings": []
   },
   "STLD": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.6,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-23",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.695,
+    "capex": 0.6,
+    "free_cash_flow": 1.095,
+    "interest_paid": 0.187,
+    "total_cash": 0.929,
+    "total_debt": 4.2,
+    "net_debt": 3.271,
+    "shares_outstanding": 0.142,
     "fcf_history": [
       [
         "2007-12-31",
@@ -44147,6 +44371,26 @@
         0.036
       ],
       [
+        "2011-12-31",
+        0.319
+      ],
+      [
+        "2012-12-31",
+        0.222
+      ],
+      [
+        "2013-12-31",
+        0.125
+      ],
+      [
+        "2014-12-31",
+        0.516
+      ],
+      [
+        "2015-12-31",
+        0.939
+      ],
+      [
         "2016-12-31",
         0.655
       ],
@@ -44160,52 +44404,52 @@
       ],
       [
         "2019-12-31",
-        0.944
+        0.938
       ],
       [
         "2020-12-31",
-        -0.211
+        -0.231
       ],
       [
         "2021-12-31",
-        1.198
+        1.165
       ],
       [
         "2022-12-31",
-        3.552
+        3.535
       ],
       [
         "2023-12-31",
-        1.862
+        1.846
       ],
       [
         "2024-12-31",
-        -0.024
+        -0.036
       ],
       [
         "2025-12-31",
-        0.502
+        0.5
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-23",
-    "free_cash_flow": 1.095,
-    "interest_paid": 0.187,
-    "net_debt": 3.271,
-    "operating_cash_flow": 1.695,
-    "schema": 5,
-    "shares_outstanding": 0.142,
-    "source": "SEC EDGAR",
-    "total_cash": 0.929,
-    "total_debt": 4.2,
     "warnings": []
   },
   "STT": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 1.557,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-28",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": -2.177,
+    "capex": 1.557,
+    "free_cash_flow": -3.734,
+    "interest_paid": 7.798,
+    "total_cash": 4.796,
+    "total_debt": 25.132,
+    "net_debt": 20.336,
+    "shares_outstanding": 0.272,
     "fcf_history": [
       [
         "2007-12-31",
@@ -44284,18 +44528,6 @@
         10.843
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-28",
-    "free_cash_flow": -3.734,
-    "interest_paid": 7.798,
-    "net_debt": 20.336,
-    "operating_cash_flow": -2.177,
-    "schema": 5,
-    "shares_outstanding": 0.272,
-    "source": "SEC EDGAR",
-    "total_cash": 4.796,
-    "total_debt": 25.132,
     "warnings": []
   },
   "STX": {
@@ -44750,10 +44982,22 @@
     "warnings": []
   },
   "SYF": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.0,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-22",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 9.555,
+    "capex": 0.0,
+    "free_cash_flow": 9.555,
+    "interest_paid": 4.162,
+    "total_cash": 15.901,
+    "total_debt": 17.025,
+    "net_debt": 1.124,
+    "shares_outstanding": 0.311,
     "fcf_history": [
       [
         "2012-12-31",
@@ -44812,18 +45056,6 @@
         9.851
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-22",
-    "free_cash_flow": 9.555,
-    "interest_paid": 4.162,
-    "net_debt": 1.124,
-    "operating_cash_flow": 9.555,
-    "schema": 5,
-    "shares_outstanding": 0.311,
-    "source": "SEC EDGAR",
-    "total_cash": 15.901,
-    "total_debt": 17.025,
     "warnings": [
       "capex_missing"
     ]
@@ -45954,7 +46186,7 @@
     "schema": 5,
     "source": "SEC EDGAR",
     "currency": "USD",
-    "fetched_at": "2026-10-29",
+    "fetched_at": "2026-12-02",
     "filed": "2026-10-29",
     "fcf_basis": "TTM",
     "fcf_period_end": "2026-09-30",
@@ -47806,10 +48038,22 @@
     "warnings": []
   },
   "TXT": {
-    "balance_sheet_date": "2026-10-03",
-    "capex": 0.503,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-10-03",
+    "balance_sheet_date": "2026-10-03",
+    "operating_cash_flow": 1.312,
+    "capex": 0.503,
+    "free_cash_flow": 0.809,
+    "interest_paid": null,
+    "total_cash": 1.696,
+    "total_debt": 3.804,
+    "net_debt": 2.108,
+    "shares_outstanding": 0.169,
     "fcf_history": [
       [
         "2009-01-03",
@@ -47884,18 +48128,6 @@
         0.929
       ]
     ],
-    "fcf_period_end": "2026-10-03",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 0.809,
-    "interest_paid": null,
-    "net_debt": 2.108,
-    "operating_cash_flow": 1.312,
-    "schema": 5,
-    "shares_outstanding": 0.169,
-    "source": "SEC EDGAR",
-    "total_cash": 1.696,
-    "total_debt": 3.804,
     "warnings": [
       "debt_from_yahoo"
     ]
@@ -48219,23 +48451,23 @@
     "schema": 5,
     "source": "SEC EDGAR",
     "currency": "USD",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-04-30",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-11-03",
     "fcf_basis": "TTM",
-    "fcf_period_end": "2026-03-31",
-    "balance_sheet_date": "2026-03-31",
-    "operating_cash_flow": 0.875,
-    "capex": 0.272,
-    "free_cash_flow": 0.603,
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 0.854,
+    "capex": 0.258,
+    "free_cash_flow": 0.596,
     "interest_paid": 0.189,
     "total_cash": 0.001,
-    "total_debt": 5.663,
-    "net_debt": 5.662,
-    "shares_outstanding": 0.325,
+    "total_debt": 5.756,
+    "net_debt": 5.755,
+    "shares_outstanding": 0.317,
     "fcf_history": [
       [
         "2008-12-31",
-        0.02
+        0.001
       ],
       [
         "2009-12-31",
@@ -48251,7 +48483,7 @@
       ],
       [
         "2012-12-31",
-        0.08
+        0.071
       ],
       [
         "2013-12-31",
@@ -49431,10 +49663,22 @@
     "warnings": []
   },
   "VMC": {
-    "balance_sheet_date": "2026-09-30",
-    "capex": 0.733,
+    "schema": 5,
+    "source": "SEC EDGAR",
     "currency": "USD",
+    "fetched_at": "2026-12-02",
+    "filed": "2026-10-29",
     "fcf_basis": "TTM",
+    "fcf_period_end": "2026-09-30",
+    "balance_sheet_date": "2026-09-30",
+    "operating_cash_flow": 1.514,
+    "capex": 0.733,
+    "free_cash_flow": 0.778,
+    "interest_paid": 0.222,
+    "total_cash": 0.107,
+    "total_debt": 4.681,
+    "net_debt": 4.574,
+    "shares_outstanding": 0.128,
     "fcf_history": [
       [
         "2007-12-31",
@@ -49498,33 +49742,21 @@
       ],
       [
         "2022-12-31",
-        0.536
+        0.535
       ],
       [
         "2023-12-31",
-        0.664
+        0.662
       ],
       [
         "2024-12-31",
-        0.806
+        0.805
       ],
       [
         "2025-12-31",
-        1.135
+        1.134
       ]
     ],
-    "fcf_period_end": "2026-09-30",
-    "fetched_at": "2026-10-29",
-    "filed": "2026-10-29",
-    "free_cash_flow": 0.781,
-    "interest_paid": 0.222,
-    "net_debt": 4.574,
-    "operating_cash_flow": 1.514,
-    "schema": 5,
-    "shares_outstanding": 0.128,
-    "source": "SEC EDGAR",
-    "total_cash": 0.107,
-    "total_debt": 4.681,
     "warnings": []
   },
   "VMRK": {
@@ -52117,7 +52349,7 @@
     "schema": 5,
     "source": "SEC EDGAR",
     "currency": "USD",
-    "fetched_at": "2026-10-29",
+    "fetched_at": "2026-12-02",
     "filed": "2026-10-29",
     "fcf_basis": "TTM",
     "fcf_period_end": "2026-09-30",
@@ -52161,15 +52393,15 @@
       ],
       [
         "2016-12-31",
-        0.139
+        0.123
       ],
       [
         "2017-12-31",
-        0.281
+        0.261
       ],
       [
         "2018-12-31",
-        0.551
+        0.529
       ],
       [
         "2019-12-31",
