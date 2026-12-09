@@ -671,143 +671,143 @@
       "holdings": [
         {
           "ticker": "2330.TW",
-          "weight": 0.136293,
+          "weight": 0.136242,
           "name": "Taiwan Semiconductor Manufacturing Company Limited"
         },
         {
           "ticker": "005930.KS",
-          "weight": 0.056009,
+          "weight": 0.053998,
           "name": "Samsung Electronics Co., Ltd."
         },
         {
           "ticker": "000660.KS",
-          "weight": 0.045031,
+          "weight": 0.043344,
           "name": "SK hynix Inc."
         },
         {
           "ticker": "0700.HK",
-          "weight": 0.021056,
+          "weight": 0.021223,
           "name": "Tencent Holdings Limited"
         },
         {
           "ticker": "BABAF",
-          "weight": 0.0148,
+          "weight": 0.0147,
           "name": "Alibaba Group Holding Limited"
         },
         {
           "ticker": "2454.TW",
-          "weight": 0.013828,
+          "weight": 0.013622,
           "name": "MediaTek Inc."
         },
         {
           "ticker": "HDFCBANK.NS",
-          "weight": 0.008344,
+          "weight": 0.008511,
           "name": "HDFC Bank Limited"
         },
         {
           "ticker": "CICHF",
-          "weight": 0.0083,
+          "weight": 0.0085,
           "name": "China Construction Bank Corporation"
         },
         {
-          "ticker": "005935.KS",
-          "weight": 0.007929,
-          "name": "Samsung Electronics Co., Ltd."
-        },
-        {
           "ticker": "ICICIBANK.NS",
-          "weight": 0.007429,
+          "weight": 0.007687,
           "name": "ICICI Bank Limited"
         },
         {
-          "ticker": "2317.TW",
-          "weight": 0.006713,
-          "name": "Hon Hai Precision Industry Co., Ltd."
+          "ticker": "005935.KS",
+          "weight": 0.007685,
+          "name": "Samsung Electronics Co., Ltd."
         },
         {
           "ticker": "RELIANCE.NS",
-          "weight": 0.006513,
+          "weight": 0.006763,
           "name": "Reliance Industries Limited"
         },
         {
+          "ticker": "2317.TW",
+          "weight": 0.006656,
+          "name": "Hon Hai Precision Industry Co., Ltd."
+        },
+        {
           "ticker": "2308.TW",
-          "weight": 0.005796,
+          "weight": 0.005725,
           "name": "Delta Electronics, Inc."
         },
         {
           "ticker": "IDCBF",
-          "weight": 0.005,
+          "weight": 0.0051,
           "name": "Industrial and Commercial Bank of China Limited"
         },
         {
           "ticker": "BHARTIARTL.NS",
-          "weight": 0.004884,
+          "weight": 0.005022,
           "name": "Bharti Airtel Limited"
         },
         {
           "ticker": "3711.TW",
-          "weight": 0.004681,
+          "weight": 0.004708,
           "name": "ASE Technology Holding Co., Ltd."
         },
         {
           "ticker": "402340.KS",
-          "weight": 0.004676,
+          "weight": 0.004506,
           "name": "SK Square Co., Ltd."
         },
         {
           "ticker": "1810.HK",
-          "weight": 0.004171,
+          "weight": 0.004203,
           "name": "Xiaomi Corporation"
         },
         {
           "ticker": "3988.HK",
-          "weight": 0.003969,
+          "weight": 0.004098,
           "name": "Bank of China Limited"
         },
         {
           "ticker": "1120.SR",
-          "weight": 0.003766,
+          "weight": 0.003894,
           "name": "Al Rajhi Banking and Investment Corporation"
         },
         {
-          "ticker": "009150.KS",
-          "weight": 0.0035,
-          "name": "Samsung Electro-Mechanics Co., Ltd."
-        },
-        {
           "ticker": "NU",
-          "weight": 0.003459,
+          "weight": 0.003486,
           "name": "Nu Holdings Ltd."
         },
         {
+          "ticker": "2222.SR",
+          "weight": 0.003484,
+          "name": "Saudi Arabian Oil Company"
+        },
+        {
+          "ticker": "3690.HK",
+          "weight": 0.003384,
+          "name": "Meituan"
+        },
+        {
+          "ticker": "009150.KS",
+          "weight": 0.0032,
+          "name": "Samsung Electro-Mechanics Co., Ltd."
+        },
+        {
           "ticker": "9988.HK",
-          "weight": 0.000252,
+          "weight": 0.000367,
           "name": "Alibaba Group Holding Limited"
         },
         {
           "ticker": "0939.HK",
-          "weight": 0.000146,
+          "weight": 0.000206,
           "name": "China Construction Bank Corporation"
         },
         {
           "ticker": "1398.HK",
-          "weight": 8.7e-05,
+          "weight": 0.000125,
           "name": "Industrial and Commercial Bank of China Limited"
         },
         {
-          "ticker": "2222.SR",
-          "weight": 5.9e-05,
-          "name": "Saudi Arabian Oil Company"
-        },
-        {
           "ticker": "ANG.JO",
-          "weight": 5.5e-05,
+          "weight": 8.2e-05,
           "name": "AngloGold Ashanti plc"
-        },
-        {
-          "ticker": "3690.HK",
-          "weight": 5.5e-05,
-          "name": "Meituan"
         }
       ]
     },
@@ -950,18 +950,18 @@
       "holdings": [
         {
           "ticker": "AAPL",
-          "weight": 0.031839,
+          "weight": 0.03251,
           "name": "Apple Inc."
         },
         {
-          "ticker": "NVDA",
-          "weight": 0.021181,
-          "name": "NVIDIA Corporation"
+          "ticker": "MSFT",
+          "weight": 0.021718,
+          "name": "Microsoft Corporation"
         },
         {
-          "ticker": "MSFT",
-          "weight": 0.021047,
-          "name": "Microsoft Corporation"
+          "ticker": "NVDA",
+          "weight": 0.020196,
+          "name": "NVIDIA Corporation"
         },
         {
           "ticker": "RY.TO",
@@ -970,7 +970,7 @@
         },
         {
           "ticker": "AMZN",
-          "weight": 0.015763,
+          "weight": 0.015986,
           "name": "Amazon.com, Inc."
         },
         {
@@ -985,22 +985,22 @@
         },
         {
           "ticker": "GOOGL",
-          "weight": 0.010568,
+          "weight": 0.010747,
           "name": "Alphabet Inc."
         },
         {
           "ticker": "AVGO",
-          "weight": 0.009493,
+          "weight": 0.009404,
           "name": "Broadcom Inc."
         },
         {
           "ticker": "META",
-          "weight": 0.008687,
+          "weight": 0.009135,
           "name": "Meta Platforms, Inc."
         },
         {
           "ticker": "GOOG",
-          "weight": 0.008463,
+          "weight": 0.008598,
           "name": "Alphabet Inc."
         },
         {
@@ -1019,19 +1019,14 @@
           "name": "The Bank of Nova Scotia"
         },
         {
-          "ticker": "TSLA",
+          "ticker": "LLY",
           "weight": 0.007299,
-          "name": "Tesla, Inc."
+          "name": "Eli Lilly and Company"
         },
         {
           "ticker": "CM.TO",
           "weight": 0.007269,
           "name": "Canadian Imperial Bank of Commerce"
-        },
-        {
-          "ticker": "LLY",
-          "weight": 0.00721,
-          "name": "Eli Lilly and Company"
         },
         {
           "ticker": "CNQ.TO",
@@ -1050,13 +1045,18 @@
         },
         {
           "ticker": "2330.TW",
-          "weight": 0.00676,
+          "weight": 0.006758,
           "name": "Taiwan Semiconductor Manufacturing Company Limited"
         },
         {
           "ticker": "AEM.TO",
           "weight": 0.006752,
           "name": "Agnico Eagle Mines Limited"
+        },
+        {
+          "ticker": "TSLA",
+          "weight": 0.006627,
+          "name": "Tesla, Inc."
         },
         {
           "ticker": "CP.TO",
@@ -1072,11 +1072,6 @@
           "ticker": "JPM",
           "weight": 0.005329,
           "name": "JPMorgan Chase & Co."
-        },
-        {
-          "ticker": "MU",
-          "weight": 0.005194,
-          "name": "Micron Technology, Inc."
         },
         {
           "ticker": "ASML.AS",
@@ -1099,13 +1094,13 @@
           "name": "TC Energy Corporation"
         },
         {
-          "ticker": "AMD",
-          "weight": 0.004657,
-          "name": "Advanced Micro Devices, Inc."
+          "ticker": "MU",
+          "weight": 0.004881,
+          "name": "Micron Technology, Inc."
         },
         {
           "ticker": "V",
-          "weight": 0.004612,
+          "weight": 0.004702,
           "name": "Visa Inc."
         },
         {
@@ -1119,13 +1114,18 @@
           "name": "Barrick Mining Corporation"
         },
         {
+          "ticker": "AMD",
+          "weight": 0.004478,
+          "name": "Advanced Micro Devices, Inc."
+        },
+        {
           "ticker": "XOM",
-          "weight": 0.004209,
+          "weight": 0.004254,
           "name": "ExxonMobil Holdings Corporation"
         },
         {
           "ticker": "JNJ",
-          "weight": 0.004075,
+          "weight": 0.00412,
           "name": "Johnson & Johnson"
         },
         {
@@ -1145,7 +1145,7 @@
         },
         {
           "ticker": "MA",
-          "weight": 0.003403,
+          "weight": 0.003493,
           "name": "Mastercard Incorporated"
         },
         {
@@ -1164,14 +1164,14 @@
           "name": "Waste Connections, Inc."
         },
         {
+          "ticker": "ABBV",
+          "weight": 0.003269,
+          "name": "AbbVie Inc."
+        },
+        {
           "ticker": "ATD.TO",
           "weight": 0.003234,
           "name": "Alimentation Couche-Tard Inc."
-        },
-        {
-          "ticker": "ABBV",
-          "weight": 0.003224,
-          "name": "AbbVie Inc."
         },
         {
           "ticker": "DOL.TO",
@@ -1204,9 +1204,9 @@
           "name": "HSBC Holdings plc"
         },
         {
-          "ticker": "005930.KS",
-          "weight": 0.002778,
-          "name": "Samsung Electronics Co., Ltd."
+          "ticker": "CSCO",
+          "weight": 0.002776,
+          "name": "Cisco Systems, Inc."
         },
         {
           "ticker": "SHEL.L",
@@ -1219,9 +1219,14 @@
           "name": "Cenovus Energy Inc."
         },
         {
-          "ticker": "CSCO",
-          "weight": 0.002732,
-          "name": "Cisco Systems, Inc."
+          "ticker": "CVX",
+          "weight": 0.002687,
+          "name": "Chevron Corporation"
+        },
+        {
+          "ticker": "005930.KS",
+          "weight": 0.002678,
+          "name": "Samsung Electronics Co., Ltd."
         },
         {
           "ticker": "NESN.SW",
@@ -1229,9 +1234,9 @@
           "name": "Nestl\u00e9 S.A."
         },
         {
-          "ticker": "CVX",
+          "ticker": "PG",
           "weight": 0.002642,
-          "name": "Chevron Corporation"
+          "name": "The Procter & Gamble Company"
         },
         {
           "ticker": "PLTR",
@@ -1239,19 +1244,14 @@
           "name": "Palantir Technologies Inc."
         },
         {
-          "ticker": "PG",
-          "weight": 0.002597,
-          "name": "The Procter & Gamble Company"
-        },
-        {
-          "ticker": "000660.KS",
-          "weight": 0.002234,
-          "name": "SK hynix Inc."
-        },
-        {
           "ticker": "8306.T",
           "weight": 0.002163,
           "name": "Mitsubishi UFJ Financial Group, Inc."
+        },
+        {
+          "ticker": "000660.KS",
+          "weight": 0.00215,
+          "name": "SK hynix Inc."
         },
         {
           "ticker": "SIE.DE",
@@ -1340,128 +1340,128 @@
         },
         {
           "ticker": "0700.HK",
-          "weight": 0.001044,
+          "weight": 0.001053,
           "name": "Tencent Holdings Limited"
         },
         {
           "ticker": "BABAF",
-          "weight": 0.000734,
+          "weight": 0.000729,
           "name": "Alibaba Group Holding Limited"
         },
         {
           "ticker": "2454.TW",
-          "weight": 0.000686,
+          "weight": 0.000676,
           "name": "MediaTek Inc."
         },
         {
           "ticker": "HDFCBANK.NS",
-          "weight": 0.000414,
+          "weight": 0.000422,
           "name": "HDFC Bank Limited"
         },
         {
           "ticker": "CICHF",
-          "weight": 0.000412,
+          "weight": 0.000422,
           "name": "China Construction Bank Corporation"
         },
         {
-          "ticker": "005935.KS",
-          "weight": 0.000393,
-          "name": "Samsung Electronics Co., Ltd."
-        },
-        {
           "ticker": "ICICIBANK.NS",
-          "weight": 0.000368,
+          "weight": 0.000381,
           "name": "ICICI Bank Limited"
         },
         {
-          "ticker": "2317.TW",
-          "weight": 0.000333,
-          "name": "Hon Hai Precision Industry Co., Ltd."
+          "ticker": "005935.KS",
+          "weight": 0.000381,
+          "name": "Samsung Electronics Co., Ltd."
         },
         {
           "ticker": "RELIANCE.NS",
-          "weight": 0.000323,
+          "weight": 0.000335,
           "name": "Reliance Industries Limited"
         },
         {
+          "ticker": "2317.TW",
+          "weight": 0.00033,
+          "name": "Hon Hai Precision Industry Co., Ltd."
+        },
+        {
           "ticker": "2308.TW",
-          "weight": 0.000287,
+          "weight": 0.000284,
           "name": "Delta Electronics, Inc."
         },
         {
           "ticker": "IDCBF",
-          "weight": 0.000248,
+          "weight": 0.000253,
           "name": "Industrial and Commercial Bank of China Limited"
         },
         {
           "ticker": "BHARTIARTL.NS",
-          "weight": 0.000242,
+          "weight": 0.000249,
           "name": "Bharti Airtel Limited"
         },
         {
           "ticker": "3711.TW",
-          "weight": 0.000232,
+          "weight": 0.000234,
           "name": "ASE Technology Holding Co., Ltd."
         },
         {
           "ticker": "402340.KS",
-          "weight": 0.000232,
+          "weight": 0.000223,
           "name": "SK Square Co., Ltd."
         },
         {
           "ticker": "1810.HK",
-          "weight": 0.000207,
+          "weight": 0.000208,
           "name": "Xiaomi Corporation"
         },
         {
           "ticker": "3988.HK",
-          "weight": 0.000197,
+          "weight": 0.000203,
           "name": "Bank of China Limited"
         },
         {
           "ticker": "1120.SR",
-          "weight": 0.000187,
+          "weight": 0.000193,
           "name": "Al Rajhi Banking and Investment Corporation"
         },
         {
-          "ticker": "009150.KS",
-          "weight": 0.000174,
-          "name": "Samsung Electro-Mechanics Co., Ltd."
-        },
-        {
           "ticker": "NU",
-          "weight": 0.000172,
+          "weight": 0.000173,
           "name": "Nu Holdings Ltd."
         },
         {
+          "ticker": "2222.SR",
+          "weight": 0.000173,
+          "name": "Saudi Arabian Oil Company"
+        },
+        {
+          "ticker": "3690.HK",
+          "weight": 0.000168,
+          "name": "Meituan"
+        },
+        {
+          "ticker": "009150.KS",
+          "weight": 0.000159,
+          "name": "Samsung Electro-Mechanics Co., Ltd."
+        },
+        {
           "ticker": "9988.HK",
-          "weight": 1.2e-05,
+          "weight": 1.8e-05,
           "name": "Alibaba Group Holding Limited"
         },
         {
           "ticker": "0939.HK",
-          "weight": 7e-06,
+          "weight": 1e-05,
           "name": "China Construction Bank Corporation"
         },
         {
           "ticker": "1398.HK",
-          "weight": 4e-06,
+          "weight": 6e-06,
           "name": "Industrial and Commercial Bank of China Limited"
         },
         {
-          "ticker": "2222.SR",
-          "weight": 3e-06,
-          "name": "Saudi Arabian Oil Company"
-        },
-        {
           "ticker": "ANG.JO",
-          "weight": 3e-06,
+          "weight": 4e-06,
           "name": "AngloGold Ashanti plc"
-        },
-        {
-          "ticker": "3690.HK",
-          "weight": 3e-06,
-          "name": "Meituan"
         }
       ]
     },
@@ -1472,52 +1472,47 @@
       "holdings": [
         {
           "ticker": "AAPL",
-          "weight": 0.071096,
+          "weight": 0.072601,
           "name": "Apple Inc."
         },
         {
-          "ticker": "NVDA",
-          "weight": 0.047303,
-          "name": "NVIDIA Corporation"
-        },
-        {
           "ticker": "MSFT",
-          "weight": 0.047021,
+          "weight": 0.048479,
           "name": "Microsoft Corporation"
         },
         {
+          "ticker": "NVDA",
+          "weight": 0.045093,
+          "name": "NVIDIA Corporation"
+        },
+        {
           "ticker": "AMZN",
-          "weight": 0.035172,
+          "weight": 0.035689,
           "name": "Amazon.com, Inc."
         },
         {
           "ticker": "GOOGL",
-          "weight": 0.023605,
+          "weight": 0.024027,
           "name": "Alphabet Inc."
         },
         {
           "ticker": "AVGO",
-          "weight": 0.021806,
+          "weight": 0.021618,
           "name": "Broadcom Inc."
         },
         {
           "ticker": "META",
-          "weight": 0.019419,
+          "weight": 0.020407,
           "name": "Meta Platforms, Inc."
         },
         {
           "ticker": "GOOG",
-          "weight": 0.018856,
+          "weight": 0.019185,
           "name": "Alphabet Inc."
         },
         {
-          "ticker": "TSLA",
-          "weight": 0.016316,
-          "name": "Tesla, Inc."
-        },
-        {
           "ticker": "LLY",
-          "weight": 0.016082,
+          "weight": 0.01627,
           "name": "Eli Lilly and Company"
         },
         {
@@ -1526,33 +1521,38 @@
           "name": "Berkshire Hathaway Inc."
         },
         {
+          "ticker": "TSLA",
+          "weight": 0.014765,
+          "name": "Tesla, Inc."
+        },
+        {
           "ticker": "JPM",
           "weight": 0.011896,
           "name": "JPMorgan Chase & Co."
         },
         {
           "ticker": "MU",
-          "weight": 0.011568,
+          "weight": 0.010909,
           "name": "Micron Technology, Inc."
         },
         {
-          "ticker": "AMD",
-          "weight": 0.010392,
-          "name": "Advanced Micro Devices, Inc."
-        },
-        {
           "ticker": "V",
-          "weight": 0.010344,
+          "weight": 0.010486,
           "name": "Visa Inc."
         },
         {
+          "ticker": "AMD",
+          "weight": 0.009969,
+          "name": "Advanced Micro Devices, Inc."
+        },
+        {
           "ticker": "XOM",
-          "weight": 0.009404,
+          "weight": 0.009498,
           "name": "ExxonMobil Holdings Corporation"
         },
         {
           "ticker": "JNJ",
-          "weight": 0.009122,
+          "weight": 0.009216,
           "name": "Johnson & Johnson"
         },
         {
@@ -1562,12 +1562,12 @@
         },
         {
           "ticker": "MA",
-          "weight": 0.007617,
+          "weight": 0.007759,
           "name": "Mastercard Incorporated"
         },
         {
           "ticker": "ABBV",
-          "weight": 0.007194,
+          "weight": 0.007288,
           "name": "AbbVie Inc."
         },
         {
@@ -1577,23 +1577,23 @@
         },
         {
           "ticker": "CSCO",
-          "weight": 0.006066,
+          "weight": 0.006207,
           "name": "Cisco Systems, Inc."
         },
         {
           "ticker": "CVX",
-          "weight": 0.005924,
+          "weight": 0.005972,
           "name": "Chevron Corporation"
+        },
+        {
+          "ticker": "PG",
+          "weight": 0.005878,
+          "name": "The Procter & Gamble Company"
         },
         {
           "ticker": "PLTR",
           "weight": 0.005784,
           "name": "Palantir Technologies Inc."
-        },
-        {
-          "ticker": "PG",
-          "weight": 0.005784,
-          "name": "The Procter & Gamble Company"
         },
         {
           "ticker": "SPCX",
@@ -1697,12 +1697,12 @@
         },
         {
           "ticker": "ROIV",
-          "weight": 0.000191,
+          "weight": 0.000189,
           "name": "Roivant Sciences Ltd."
         },
         {
           "ticker": "USFD",
-          "weight": 0.000184,
+          "weight": 0.000186,
           "name": "US Foods Holding Corp."
         },
         {
@@ -1712,12 +1712,12 @@
         },
         {
           "ticker": "ENTG",
-          "weight": 0.000181,
+          "weight": 0.000176,
           "name": "Entegris, Inc."
         },
         {
           "ticker": "UTHR",
-          "weight": 0.000181,
+          "weight": 0.000176,
           "name": "United Therapeutics Corporation"
         },
         {
@@ -1726,53 +1726,43 @@
           "name": "XPO, Inc."
         },
         {
+          "ticker": "THC",
+          "weight": 0.000171,
+          "name": "Tenet Healthcare Corporation"
+        },
+        {
           "ticker": "RGLD",
           "weight": 0.000168,
           "name": "Royal Gold, Inc."
         },
         {
-          "ticker": "THC",
-          "weight": 0.000168,
-          "name": "Tenet Healthcare Corporation"
-        },
-        {
           "ticker": "RS",
-          "weight": 0.000163,
+          "weight": 0.000161,
           "name": "Reliance, Inc."
         },
         {
           "ticker": "WWD",
-          "weight": 0.000161,
+          "weight": 0.000158,
           "name": "Woodward, Inc."
         },
         {
           "ticker": "ITT",
-          "weight": 0.000153,
+          "weight": 0.000156,
           "name": "ITT Inc."
         },
         {
           "ticker": "LSCC",
-          "weight": 0.000153,
+          "weight": 0.00015,
           "name": "Lattice Semiconductor Corporation"
         },
         {
           "ticker": "SNX",
-          "weight": 0.000138,
+          "weight": 0.00014,
           "name": "TD SYNNEX Corporation"
         },
         {
-          "ticker": "APG",
-          "weight": 0.000135,
-          "name": "APi Group Corporation"
-        },
-        {
-          "ticker": "NVT",
-          "weight": 0.000135,
-          "name": "nVent Electric plc"
-        },
-        {
           "ticker": "PR",
-          "weight": 0.000135,
+          "weight": 0.000138,
           "name": "Permian Resources Corporation"
         },
         {
@@ -1781,14 +1771,14 @@
           "name": "Toast, Inc."
         },
         {
+          "ticker": "NVT",
+          "weight": 0.000133,
+          "name": "nVent Electric plc"
+        },
+        {
           "ticker": "RBA",
           "weight": 0.000133,
           "name": "RB Global, Inc."
-        },
-        {
-          "ticker": "NBIX",
-          "weight": 0.000133,
-          "name": "Neurocrine Biosciences, Inc."
         },
         {
           "ticker": "RGA",
@@ -1797,13 +1787,23 @@
         },
         {
           "ticker": "PFGC",
-          "weight": 0.00013,
+          "weight": 0.000133,
           "name": "Performance Food Group Company"
+        },
+        {
+          "ticker": "APG",
+          "weight": 0.00013,
+          "name": "APi Group Corporation"
         },
         {
           "ticker": "EXEL",
           "weight": 0.00013,
           "name": "Exelixis, Inc."
+        },
+        {
+          "ticker": "JLL",
+          "weight": 0.00013,
+          "name": "Jones Lang LaSalle Incorporated"
         },
         {
           "ticker": "CW",
@@ -1816,34 +1816,34 @@
           "name": "Ovintiv Inc."
         },
         {
-          "ticker": "TGTX",
-          "weight": 5.9e-05,
-          "name": "TG Therapeutics, Inc."
-        },
-        {
           "ticker": "VSAT",
-          "weight": 5.8e-05,
+          "weight": 5.9e-05,
           "name": "Viasat, Inc."
         },
         {
           "ticker": "MTCH",
-          "weight": 5.7e-05,
+          "weight": 5.8e-05,
           "name": "Match Group, Inc."
         },
         {
           "ticker": "RHP",
-          "weight": 5.7e-05,
+          "weight": 5.8e-05,
           "name": "Ryman Hospitality Properties, Inc."
-        },
-        {
-          "ticker": "PTGX",
-          "weight": 5.6e-05,
-          "name": "Protagonist Therapeutics, Inc."
         },
         {
           "ticker": "LTH",
           "weight": 5.6e-05,
           "name": "Life Time Group Holdings, Inc."
+        },
+        {
+          "ticker": "TGTX",
+          "weight": 5.6e-05,
+          "name": "TG Therapeutics, Inc."
+        },
+        {
+          "ticker": "PTGX",
+          "weight": 5.6e-05,
+          "name": "Protagonist Therapeutics, Inc."
         },
         {
           "ticker": "ALKS",
@@ -1857,7 +1857,7 @@
         },
         {
           "ticker": "RAL",
-          "weight": 5e-05,
+          "weight": 4.9e-05,
           "name": "Ralliant Corporation"
         },
         {
@@ -1881,19 +1881,24 @@
           "name": "Mohawk Industries, Inc."
         },
         {
-          "ticker": "ESI",
+          "ticker": "SM",
+          "weight": 4.6e-05,
+          "name": "SM Energy Company"
+        },
+        {
+          "ticker": "MBGL",
           "weight": 4.5e-05,
-          "name": "Element Solutions Inc"
+          "name": "Mobility Global, Inc."
         },
         {
           "ticker": "LW",
-          "weight": 4.3e-05,
+          "weight": 4.4e-05,
           "name": "Lamb Weston Holdings, Inc."
         },
         {
-          "ticker": "TRNO",
-          "weight": 4.3e-05,
-          "name": "Terreno Realty Corporation"
+          "ticker": "ESI",
+          "weight": 4.4e-05,
+          "name": "Element Solutions Inc"
         },
         {
           "ticker": "TFX",
@@ -1901,9 +1906,24 @@
           "name": "Teleflex Incorporated"
         },
         {
-          "ticker": "MBGL",
+          "ticker": "KMX",
           "weight": 4.3e-05,
-          "name": "Mobility Global, Inc."
+          "name": "CarMax, Inc."
+        },
+        {
+          "ticker": "ETSY",
+          "weight": 4.3e-05,
+          "name": "Etsy, Inc."
+        },
+        {
+          "ticker": "TRNO",
+          "weight": 4.2e-05,
+          "name": "Terreno Realty Corporation"
+        },
+        {
+          "ticker": "CAG",
+          "weight": 4.2e-05,
+          "name": "Conagra Brands, Inc."
         },
         {
           "ticker": "FSS",
@@ -1911,29 +1931,9 @@
           "name": "Federal Signal Corporation"
         },
         {
-          "ticker": "SM",
-          "weight": 4.2e-05,
-          "name": "SM Energy Company"
-        },
-        {
-          "ticker": "KMX",
-          "weight": 4.2e-05,
-          "name": "CarMax, Inc."
-        },
-        {
           "ticker": "EMN",
-          "weight": 4.2e-05,
+          "weight": 4.1e-05,
           "name": "Eastman Chemical Company"
-        },
-        {
-          "ticker": "BOX",
-          "weight": 4.1e-05,
-          "name": "Box, Inc."
-        },
-        {
-          "ticker": "CAG",
-          "weight": 4.1e-05,
-          "name": "Conagra Brands, Inc."
         }
       ]
     },
@@ -1944,13 +1944,8 @@
       "holdings": [
         {
           "ticker": "REP.MC",
-          "weight": 0.0184,
+          "weight": 0.0182,
           "name": "Repsol, S.A."
-        },
-        {
-          "ticker": "9843.T",
-          "weight": 0.0175,
-          "name": "Nitori Holdings Co., Ltd."
         },
         {
           "ticker": "QGEN",
@@ -1958,19 +1953,24 @@
           "name": "Qiagen N.V."
         },
         {
+          "ticker": "9843.T",
+          "weight": 0.0171,
+          "name": "Nitori Holdings Co., Ltd."
+        },
+        {
           "ticker": "ENX.PA",
-          "weight": 0.0169,
+          "weight": 0.0171,
           "name": "Euronext N.V."
+        },
+        {
+          "ticker": "ZURN.SW",
+          "weight": 0.0158,
+          "name": "Zurich Insurance Group AG"
         },
         {
           "ticker": "9735.T",
           "weight": 0.0157,
           "name": "SECOM CO., LTD."
-        },
-        {
-          "ticker": "ZURN.SW",
-          "weight": 0.0156,
-          "name": "Zurich Insurance Group AG"
         },
         {
           "ticker": "DB1.DE",
@@ -1979,7 +1979,7 @@
         },
         {
           "ticker": "4452.T",
-          "weight": 0.0149,
+          "weight": 0.0147,
           "name": "Kao Corporation"
         },
         {
@@ -1988,43 +1988,43 @@
           "name": "Insurance Australia Group Limited"
         },
         {
-          "ticker": "9022.T",
-          "weight": 0.0146,
-          "name": "Central Japan Railway Company"
-        },
-        {
-          "ticker": "CHKP",
-          "weight": 0.0146,
-          "name": "Check Point Software Technologies Ltd."
-        },
-        {
-          "ticker": "4661.T",
-          "weight": 0.0146,
-          "name": "Oriental Land Co., Ltd."
-        },
-        {
           "ticker": "SPSN.SW",
           "weight": 0.0145,
           "name": "Swiss Prime Site AG"
         },
         {
-          "ticker": "LSEG.L",
-          "weight": 0.0141,
-          "name": "London Stock Exchange Group plc"
+          "ticker": "9022.T",
+          "weight": 0.0145,
+          "name": "Central Japan Railway Company"
+        },
+        {
+          "ticker": "CHKP",
+          "weight": 0.0143,
+          "name": "Check Point Software Technologies Ltd."
         },
         {
           "ticker": "ORA.PA",
-          "weight": 0.014,
+          "weight": 0.0143,
           "name": "Orange S.A."
         },
         {
+          "ticker": "4661.T",
+          "weight": 0.0142,
+          "name": "Oriental Land Co., Ltd."
+        },
+        {
+          "ticker": "LSEG.L",
+          "weight": 0.0142,
+          "name": "London Stock Exchange Group plc"
+        },
+        {
           "ticker": "AD.AS",
-          "weight": 0.0138,
+          "weight": 0.014,
           "name": "Koninklijke Ahold Delhaize N.V."
         },
         {
           "ticker": "TRYG.CO",
-          "weight": 0.0135,
+          "weight": 0.0136,
           "name": "Tryg A/S"
         },
         {
@@ -2034,12 +2034,17 @@
         },
         {
           "ticker": "7532.T",
-          "weight": 0.0133,
+          "weight": 0.0131,
           "name": "Pan Pacific International Holdings Corporation"
         },
         {
+          "ticker": "4578.T",
+          "weight": 0.013,
+          "name": "Otsuka Holdings Co., Ltd."
+        },
+        {
           "ticker": "TRN.MI",
-          "weight": 0.0132,
+          "weight": 0.013,
           "name": "Terna S.p.A."
         },
         {
@@ -2048,19 +2053,14 @@
           "name": "Snam S.p.A."
         },
         {
-          "ticker": "4578.T",
-          "weight": 0.0128,
-          "name": "Otsuka Holdings Co., Ltd."
-        },
-        {
           "ticker": "9433.T",
-          "weight": 0.0127,
+          "weight": 0.0129,
           "name": "KDDI Corporation"
         },
         {
-          "ticker": "9434.T",
-          "weight": 0.0126,
-          "name": "SoftBank Corp."
+          "ticker": "HLN.L",
+          "weight": 0.0127,
+          "name": "Haleon plc"
         },
         {
           "ticker": "9531.T",
@@ -2076,23 +2076,28 @@
       "holdings": [
         {
           "ticker": "TDY",
-          "weight": 0.0281,
+          "weight": 0.0273,
           "name": "Teledyne Technologies Incorporated"
         },
         {
           "ticker": "JNJ",
-          "weight": 0.027,
+          "weight": 0.0272,
           "name": "Johnson & Johnson"
         },
         {
           "ticker": "LMT",
-          "weight": 0.0265,
+          "weight": 0.0263,
           "name": "Lockheed Martin Corporation"
         },
         {
           "ticker": "DUK",
-          "weight": 0.0221,
+          "weight": 0.0222,
           "name": "Duke Energy Corporation"
+        },
+        {
+          "ticker": "CBOE",
+          "weight": 0.0211,
+          "name": "Cboe Global Markets, Inc."
         },
         {
           "ticker": "SJM",
@@ -2101,63 +2106,53 @@
         },
         {
           "ticker": "AKAM",
-          "weight": 0.0205,
+          "weight": 0.0204,
           "name": "Akamai Technologies, Inc."
         },
         {
-          "ticker": "CBOE",
-          "weight": 0.0203,
-          "name": "Cboe Global Markets, Inc."
-        },
-        {
           "ticker": "WM",
-          "weight": 0.0199,
+          "weight": 0.0201,
           "name": "Waste Management, Inc."
         },
         {
           "ticker": "MSI",
-          "weight": 0.0194,
+          "weight": 0.0191,
           "name": "Motorola Solutions, Inc."
         },
         {
           "ticker": "IBM",
-          "weight": 0.019,
+          "weight": 0.0189,
           "name": "International Business Machines Corporation"
         },
         {
           "ticker": "ROP",
-          "weight": 0.0186,
+          "weight": 0.0187,
           "name": "Roper Technologies, Inc."
         },
         {
           "ticker": "ABBV",
-          "weight": 0.0183,
+          "weight": 0.0184,
           "name": "AbbVie Inc."
         },
         {
           "ticker": "AAPL",
-          "weight": 0.018,
+          "weight": 0.0183,
           "name": "Apple Inc."
         },
         {
           "ticker": "PGR",
-          "weight": 0.0177,
+          "weight": 0.0179,
           "name": "The Progressive Corporation"
         },
         {
-          "ticker": "CRWD",
-          "weight": 0.0176,
-          "name": "CrowdStrike Holdings, Inc."
-        },
-        {
           "ticker": "TXN",
-          "weight": 0.0172,
+          "weight": 0.0169,
           "name": "Texas Instruments Incorporated"
         },
         {
-          "ticker": "GLW",
-          "weight": 0.0168,
-          "name": "Corning Incorporated"
+          "ticker": "DGX",
+          "weight": 0.0165,
+          "name": "Quest Diagnostics Incorporated"
         },
         {
           "ticker": "RSG",
@@ -2165,9 +2160,9 @@
           "name": "Republic Services, Inc."
         },
         {
-          "ticker": "DGX",
-          "weight": 0.0164,
-          "name": "Quest Diagnostics Incorporated"
+          "ticker": "CRWD",
+          "weight": 0.0162,
+          "name": "CrowdStrike Holdings, Inc."
         },
         {
           "ticker": "MRK",
@@ -2175,23 +2170,28 @@
           "name": "Merck & Co., Inc."
         },
         {
+          "ticker": "GLW",
+          "weight": 0.016,
+          "name": "Corning Incorporated"
+        },
+        {
           "ticker": "NOC",
-          "weight": 0.0158,
+          "weight": 0.0156,
           "name": "Northrop Grumman Corporation"
         },
         {
-          "ticker": "HPE",
-          "weight": 0.0155,
-          "name": "Hewlett Packard Enterprise Company"
-        },
-        {
           "ticker": "COR",
-          "weight": 0.0149,
+          "weight": 0.015,
           "name": "Cencora, Inc."
         },
         {
+          "ticker": "HPE",
+          "weight": 0.0149,
+          "name": "Hewlett Packard Enterprise Company"
+        },
+        {
           "ticker": "BMY",
-          "weight": 0.0145,
+          "weight": 0.0146,
           "name": "Bristol-Myers Squibb Company"
         },
         {
